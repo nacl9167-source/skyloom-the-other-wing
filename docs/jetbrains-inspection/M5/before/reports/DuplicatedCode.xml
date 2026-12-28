@@ -1,0 +1,26 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>43</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 43-47</description>
+  <highlighted_element>p.on('pageerror', e =&gt; errors.push(e.message))</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>4</offset>
+  <length>46</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>42</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 42-46</description>
+  <highlighted_element>p.on('pageerror', e =&gt; errors.push(e.message))</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2</offset>
+  <length>46</length>
+</problem>
+</problems>

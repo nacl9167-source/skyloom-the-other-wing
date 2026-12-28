@@ -1,0 +1,25 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tools/submission-page.mjs</file>
+  <line>94</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/submission-page.mjs" />
+  <problem_class id="RegExpRedundantEscape" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant character escape</problem_class>
+  <description>Redundant character escape &lt;code&gt;\}&lt;/code&gt; in RegExp</description>
+  <highlighted_element>\}</highlighted_element>
+  <language>RegExp</language>
+  <offset>56</offset>
+  <length>2</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/submission-page.mjs</file>
+  <line>94</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/submission-page.mjs" />
+  <problem_class id="RegExpRedundantEscape" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant character escape</problem_class>
+  <description>Redundant character escape &lt;code&gt;\}&lt;/code&gt; in RegExp</description>
+  <highlighted_element>\}</highlighted_element>
+  <language>RegExp</language>
+  <offset>58</offset>
+  <length>2</length>
+</problem>
+</problems>

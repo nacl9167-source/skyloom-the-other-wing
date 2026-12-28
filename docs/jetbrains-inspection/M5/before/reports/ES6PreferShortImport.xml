@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>6</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="ES6PreferShortImport" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Import can be shortened</problem_class>
+  <description>Import can be shortened</description>
+  <highlighted_element>'../tests/screen.mjs'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>24</offset>
+  <length>21</length>
+</problem>
+</problems>

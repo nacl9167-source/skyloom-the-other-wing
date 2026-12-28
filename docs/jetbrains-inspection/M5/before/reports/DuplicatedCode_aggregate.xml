@@ -1,0 +1,6 @@
+<root>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/tests/booth.mjs" line="43" start="2035" end="2240" />
+  <fragment file="file://$PROJECT_DIR$/tests/players.mjs" line="42" start="1521" end="1718" />
+</duplicate>
+</root>

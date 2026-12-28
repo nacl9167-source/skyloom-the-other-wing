@@ -1,0 +1,382 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tests/wing-baselines.mjs</file>
+  <line>7</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-baselines.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'fflate'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>26</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>23</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'playwright'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>24</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'vite'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>40</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>19</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'vite'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>40</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>20</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'playwright'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>8</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'jsqr'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>17</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>9</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'pngjs'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>256</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'playwright'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>1</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'vitest'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>27</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/submission-page.mjs</file>
+  <line>2</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/submission-page.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'marked'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>23</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/cover.mjs</file>
+  <line>1</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/cover.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'vite'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>29</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>7</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'fflate'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>26</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>13</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'playwright'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>9</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'fflate'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>26</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>17</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'playwright'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>3</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'pngjs'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>4</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'jsqr'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>17</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>34</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'playwright'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>35</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'vite'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>33</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>6</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'vite'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>31</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>13</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'jsqr'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>17</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>14</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'pngjs'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>20</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'playwright'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>1</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'vitest'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/screen.mjs</file>
+  <line>1</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/screen.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'pngjs'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>18</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'pngjs'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>44</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'playwright'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>45</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'vite'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>33</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>6</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'vite'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>24</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>13</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'playwright'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>200</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'pngjs'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/launch.mjs</file>
+  <line>5</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/launch.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'vite'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>24</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/pack-submission.mjs</file>
+  <line>3</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/pack-submission.mjs" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not installed</description>
+  <highlighted_element>'fflate'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>35</offset>
+  <length>8</length>
+</problem>
+</problems>

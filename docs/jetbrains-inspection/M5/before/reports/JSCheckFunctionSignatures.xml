@@ -1,0 +1,179 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>111</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>&lt;html&gt;Argument type &lt;pre&gt;&lt;code&gt;&lt;span style=&quot;&quot;&gt;{&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;seed:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;params:&amp;#32;Readonly&amp;lt;Params&amp;gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;edges:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;[],&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;version?:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;}&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt; is not assignable to parameter type &lt;code&gt;&lt;span style=&quot;&quot;&gt;Tape&lt;/span&gt;&lt;/code&gt;&lt;br/&gt;&amp;nbsp;&amp;nbsp;Object literal may only specify known properties, but the following are extra: &lt;code&gt;&lt;span style=&quot;color:#008000;&quot;&gt;'version'&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>{ ...tape, params: core.STANDARD }</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>4</offset>
+  <length>34</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>56</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 2</description>
+  <highlighted_element>('hex')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>64</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>36</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 2</description>
+  <highlighted_element>('hex')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>50</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/media-runtime.mjs</file>
+  <line>16</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/media-runtime.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 0..1</description>
+  <highlighted_element>('Run npm run record:setup before encoding or checking the film.', { cause: err })</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>19</offset>
+  <length>82</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/media-runtime.mjs</file>
+  <line>89</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/media-runtime.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 0</description>
+  <highlighted_element>('utf8')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>32</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>14</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 2</description>
+  <highlighted_element>('hex')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>59</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>222</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 1..2</description>
+  <highlighted_element>()</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>38</offset>
+  <length>2</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>45</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 0</description>
+  <highlighted_element>('en-US')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>33</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>230</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>&lt;html&gt;Argument type &lt;code&gt;&lt;span style=&quot;&quot;&gt;(x:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;)&amp;#32;=&amp;gt;&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;/code&gt; is not assignable to parameter type &lt;pre&gt;&lt;code&gt;&lt;span style=&quot;&quot;&gt;(value:&amp;#32;XPathResult,&amp;#32;index:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&amp;#32;array:&amp;#32;XPathResult[])&amp;#32;=&amp;gt;&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;br/&gt;&amp;nbsp;&amp;nbsp;Type &lt;code&gt;&lt;span style=&quot;&quot;&gt;XPathResult&lt;/span&gt;&lt;/code&gt; is not assignable to type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;/code&gt;&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;/code&gt; is not assignable to type &lt;code&gt;&lt;span style=&quot;&quot;&gt;XPathResult&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>Math.round</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/compare-wing.mjs</file>
+  <line>137</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/compare-wing.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>&lt;html&gt;Argument type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;unknown&lt;/span&gt;&lt;/code&gt; is not assignable to parameter type &lt;code&gt;&lt;span style=&quot;&quot;&gt;WingFrame&lt;/span&gt;&lt;/code&gt;&lt;br/&gt;&amp;nbsp;&amp;nbsp;Type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;unknown&lt;/span&gt;&lt;/code&gt; is not assignable to type &lt;pre&gt;&lt;code&gt;&lt;span style=&quot;&quot;&gt;Frame&amp;#32;&amp;amp;&amp;#32;{&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;origin:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;release:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;reach:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;tangent:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;land:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;caught:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;rescued:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;joined:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;early:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;snap:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;saves:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;perfect:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;clutch:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;}&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;unknown&lt;/span&gt;&lt;/code&gt; is not assignable to type &lt;code&gt;&lt;span style=&quot;&quot;&gt;Frame&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>f</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>64</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>48</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 2</description>
+  <highlighted_element>('hex')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>92</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>224</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 0</description>
+  <highlighted_element>('en-US')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>67</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/inspect-pycharm.mjs</file>
+  <line>30</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/inspect-pycharm.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 2</description>
+  <highlighted_element>('hex')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>77</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/pack-submission.mjs</file>
+  <line>14</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/pack-submission.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 2</description>
+  <highlighted_element>('hex')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>63</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/cover.html</file>
+  <line>18</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/cover.html" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>&lt;html&gt;Argument type &lt;code&gt;&lt;span style=&quot;&quot;&gt;{}&lt;/span&gt;&lt;/code&gt; is not assignable to parameter type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;string&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>html</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>44</offset>
+  <length>4</length>
+</problem>
+</problems>

@@ -1,0 +1,2597 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>16</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>17</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>11</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>18</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>40</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>22</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>22</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>22</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>29</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>29</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable CHROME_PATH</description>
+  <highlighted_element>CHROME_PATH</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>36</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>14</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>139</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>45</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>140</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>44</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>144</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>41</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>145</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>44</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>268</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;allTextContents()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>allTextContents</highlighted_element>
+  <language>JavaScript</language>
+  <offset>89</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>289</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>45</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/booth.mjs</file>
+  <line>333</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/booth.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>6</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>14</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>18</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>18</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>18</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>21</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>23</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>21</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable CHROME_PATH</description>
+  <highlighted_element>CHROME_PATH</highlighted_element>
+  <language>JavaScript</language>
+  <offset>35</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>47</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>15</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>48</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>14</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>49</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>17</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>51</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>54</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>21</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/compare-performance.mjs</file>
+  <line>129</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-performance.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable resolvedUrls</description>
+  <highlighted_element>resolvedUrls</highlighted_element>
+  <language>JavaScript</language>
+  <offset>52</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/clouds.mjs</file>
+  <line>7</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/clouds.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>12</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/clouds.mjs</file>
+  <line>12</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/clouds.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>15</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/clouds.mjs</file>
+  <line>12</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/clouds.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/clouds.mjs</file>
+  <line>13</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/clouds.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/clouds.mjs</file>
+  <line>16</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/clouds.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>17</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/clouds.mjs</file>
+  <line>16</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/clouds.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>48</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/clouds.mjs</file>
+  <line>17</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/clouds.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>15</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/clouds.mjs</file>
+  <line>28</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/clouds.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/clouds.mjs</file>
+  <line>29</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/clouds.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>6</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/clouds.mjs</file>
+  <line>32</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/clouds.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/clouds.mjs</file>
+  <line>231</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/clouds.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>6</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/clouds.mjs</file>
+  <line>231</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/clouds.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>44</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>16</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>19</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>19</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>19</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>23</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable codec_type</description>
+  <highlighted_element>codec_type</highlighted_element>
+  <language>JavaScript</language>
+  <offset>39</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>24</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable codec_type</description>
+  <highlighted_element>codec_type</highlighted_element>
+  <language>JavaScript</language>
+  <offset>39</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>28</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable codec_name</description>
+  <highlighted_element>codec_name</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>28</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable r_frame_rate</description>
+  <highlighted_element>r_frame_rate</highlighted_element>
+  <language>JavaScript</language>
+  <offset>54</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>28</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable color_space</description>
+  <highlighted_element>color_space</highlighted_element>
+  <language>JavaScript</language>
+  <offset>74</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>31</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable codec_name</description>
+  <highlighted_element>codec_name</highlighted_element>
+  <language>JavaScript</language>
+  <offset>24</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>31</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable sample_rate</description>
+  <highlighted_element>sample_rate</highlighted_element>
+  <language>JavaScript</language>
+  <offset>42</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>96</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>10</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>120</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>259</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>259</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable CHROME_PATH</description>
+  <highlighted_element>CHROME_PATH</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>323</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>17</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toHaveLength()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toHaveLength</highlighted_element>
+  <language>JavaScript</language>
+  <offset>36</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>18</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toHaveLength()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toHaveLength</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>19</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeLessThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeLessThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>27</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>30</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>27</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>33</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>33</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>34</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>28</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>35</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeGreaterThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeGreaterThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>32</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>36</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeGreaterThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeGreaterThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>50</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>44</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeGreaterThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeGreaterThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>44</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>47</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeGreaterThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeGreaterThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>78</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeGreaterThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeGreaterThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>79</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeGreaterThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeGreaterThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>14</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>80</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeGreaterThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeGreaterThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>86</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>87</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeLessThanOrEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeLessThanOrEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>19</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>88</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeLessThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeLessThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>92</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>57</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>93</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeLessThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeLessThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>26</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>94</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>95</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>101</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>23</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/handoff.test.mjs</file>
+  <line>102</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/handoff.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>28</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/submission-page.mjs</file>
+  <line>205</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/submission-page.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;EXTERNAL_FRAGMENT()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>EXTERNAL_FRAGMENT</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/submission-page.mjs</file>
+  <line>210</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/submission-page.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>12</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>12</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>12</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>12</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>25</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>25</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable CHROME_PATH</description>
+  <highlighted_element>CHROME_PATH</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>58</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>33</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>84</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;newCDPSession()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>newCDPSession</highlighted_element>
+  <language>JavaScript</language>
+  <offset>56</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>93</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>14</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>141</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>42</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>222</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>46</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>330</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>6</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/media-runtime.mjs</file>
+  <line>26</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/media-runtime.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>49</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/media-runtime.mjs</file>
+  <line>57</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/media-runtime.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/media-runtime.mjs</file>
+  <line>75</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/media-runtime.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>11</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>16</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>16</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>16</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>19</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>20</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>59</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>79</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>88</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>17</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>100</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>102</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>134</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>134</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable CHROME_PATH</description>
+  <highlighted_element>CHROME_PATH</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>173</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;setOffline()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>setOffline</highlighted_element>
+  <language>JavaScript</language>
+  <offset>25</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>180</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;evaluateAll()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>evaluateAll</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>201</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;nth()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>nth</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>211</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;locator()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>locator</highlighted_element>
+  <language>JavaScript</language>
+  <offset>79</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>212</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;locator()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>locator</highlighted_element>
+  <language>JavaScript</language>
+  <offset>70</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>220</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;selectOption()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>selectOption</highlighted_element>
+  <language>JavaScript</language>
+  <offset>31</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>237</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;nth()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>nth</highlighted_element>
+  <language>JavaScript</language>
+  <offset>47</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>247</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;locator()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>locator</highlighted_element>
+  <language>JavaScript</language>
+  <offset>91</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>28</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>32</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>32</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>32</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>33</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>36</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>23</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>36</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable CHROME_PATH</description>
+  <highlighted_element>CHROME_PATH</highlighted_element>
+  <language>JavaScript</language>
+  <offset>35</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>37</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>279</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;newCDPSession()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>newCDPSession</highlighted_element>
+  <language>JavaScript</language>
+  <offset>38</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>288</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;boundingBox()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>boundingBox</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>324</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;boundingBox()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>boundingBox</highlighted_element>
+  <language>JavaScript</language>
+  <offset>40</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>338</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>50</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>421</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>64</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>460</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>49</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>486</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;saveAs()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>saveAs</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>489</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;suggestedFilename()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>suggestedFilename</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>17</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>499</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>44</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>613</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>44</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>633</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>47</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/film-clock.mjs</file>
+  <line>44</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/film-clock.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;receivePCM()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>receivePCM</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>19</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>19</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>19</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>22</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>22</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable CHROME_PATH</description>
+  <highlighted_element>CHROME_PATH</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>250</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>28</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>306</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;newCDPSession()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>newCDPSession</highlighted_element>
+  <language>JavaScript</language>
+  <offset>35</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>491</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>6</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/wing-recovery.mjs</file>
+  <line>495</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-recovery.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>6</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>9</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>23</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>14</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>8</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>15</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>31</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>17</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>80</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>20</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>42</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>21</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>46</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>24</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>25</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>27</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>26</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>44</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>27</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>43</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>32</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>28</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>33</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>77</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>34</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>24</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>35</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>25</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>36</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>33</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>42</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>22</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>43</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeGreaterThanOrEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeGreaterThanOrEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>23</offset>
+  <length>22</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>44</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeLessThanOrEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeLessThanOrEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>34</offset>
+  <length>19</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>47</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>14</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>48</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>49</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>35</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>57</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeGreaterThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeGreaterThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>58</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeLessThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeLessThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>61</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>51</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>62</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toMatchObject()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toMatchObject</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>67</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>32</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>68</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBe()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBe</highlighted_element>
+  <language>JavaScript</language>
+  <offset>31</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>72</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toHaveLength()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toHaveLength</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>74</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeGreaterThanOrEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeGreaterThanOrEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>22</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>75</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeGreaterThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeGreaterThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>26</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>76</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeLessThanOrEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeLessThanOrEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>19</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>77</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeLessThanOrEqual()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeLessThanOrEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>39</offset>
+  <length>19</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>78</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toBeLessThan()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toBeLessThan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>43</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/film.test.mjs</file>
+  <line>79</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/film.test.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;toContain()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>toContain</highlighted_element>
+  <language>JavaScript</language>
+  <offset>24</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/compare-wing.mjs</file>
+  <line>205</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/compare-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>27</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>30</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>39</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>21</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>39</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable CHROME_PATH</description>
+  <highlighted_element>CHROME_PATH</highlighted_element>
+  <language>JavaScript</language>
+  <offset>33</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>42</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>42</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>21</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>42</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>40</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>43</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>68</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;copy()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>copy</highlighted_element>
+  <language>JavaScript</language>
+  <offset>11</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>69</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;copy()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>copy</highlighted_element>
+  <language>JavaScript</language>
+  <offset>11</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>133</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>31</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>134</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>80</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>166</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>187</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;boundingBox()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>boundingBox</highlighted_element>
+  <language>JavaScript</language>
+  <offset>45</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>291</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>44</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>346</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isVisible()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isVisible</highlighted_element>
+  <language>JavaScript</language>
+  <offset>52</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>353</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isHidden()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isHidden</highlighted_element>
+  <language>JavaScript</language>
+  <offset>46</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>12</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>12</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>12</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>16</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>16</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable CHROME_PATH</description>
+  <highlighted_element>CHROME_PATH</highlighted_element>
+  <language>JavaScript</language>
+  <offset>30</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>53</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;waitFor()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>waitFor</highlighted_element>
+  <language>JavaScript</language>
+  <offset>62</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>58</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;waitFor()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>waitFor</highlighted_element>
+  <language>JavaScript</language>
+  <offset>47</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>100</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;newCDPSession()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>newCDPSession</highlighted_element>
+  <language>JavaScript</language>
+  <offset>38</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>117</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;waitFor()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>waitFor</highlighted_element>
+  <language>JavaScript</language>
+  <offset>60</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>215</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;waitFor()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>waitFor</highlighted_element>
+  <language>JavaScript</language>
+  <offset>52</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>235</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;waitFor()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>waitFor</highlighted_element>
+  <language>JavaScript</language>
+  <offset>50</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>245</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>6</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/other-wing.mjs</file>
+  <line>250</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/other-wing.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>6</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/encode-demo.mjs</file>
+  <line>128</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/encode-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable codec_type</description>
+  <highlighted_element>codec_type</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/encode-demo.mjs</file>
+  <line>129</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/encode-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable codec_type</description>
+  <highlighted_element>codec_type</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/encode-demo.mjs</file>
+  <line>131</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/encode-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable codec_name</description>
+  <highlighted_element>codec_name</highlighted_element>
+  <language>JavaScript</language>
+  <offset>7</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/encode-demo.mjs</file>
+  <line>131</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/encode-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable r_frame_rate</description>
+  <highlighted_element>r_frame_rate</highlighted_element>
+  <language>JavaScript</language>
+  <offset>40</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/encode-demo.mjs</file>
+  <line>131</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/encode-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable codec_name</description>
+  <highlighted_element>codec_name</highlighted_element>
+  <language>JavaScript</language>
+  <offset>56</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/encode-demo.mjs</file>
+  <line>131</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/encode-demo.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable sample_rate</description>
+  <highlighted_element>sample_rate</highlighted_element>
+  <language>JavaScript</language>
+  <offset>70</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/launch.mjs</file>
+  <line>7</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/launch.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/launch.mjs</file>
+  <line>8</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/launch.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>15</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/launch.mjs</file>
+  <line>9</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/launch.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>15</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/launch.mjs</file>
+  <line>9</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/launch.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable CHROME_PATH</description>
+  <highlighted_element>CHROME_PATH</highlighted_element>
+  <language>JavaScript</language>
+  <offset>27</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/film-score.mjs</file>
+  <line>105</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/film-score.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/inspect-pycharm.mjs</file>
+  <line>7</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/inspect-pycharm.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>12</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/inspect-pycharm.mjs</file>
+  <line>7</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/inspect-pycharm.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable PYCHARM_HOME</description>
+  <highlighted_element>PYCHARM_HOME</highlighted_element>
+  <language>JavaScript</language>
+  <offset>24</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/inspect-pycharm.mjs</file>
+  <line>10</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/inspect-pycharm.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>14</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/inspect-pycharm.mjs</file>
+  <line>11</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/inspect-pycharm.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/inspect-pycharm.mjs</file>
+  <line>63</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/inspect-pycharm.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>5</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/inspect-pycharm.mjs</file>
+  <line>79</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/inspect-pycharm.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>2</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/inspect-pycharm.mjs</file>
+  <line>79</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/inspect-pycharm.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable ComSpec</description>
+  <highlighted_element>ComSpec</highlighted_element>
+  <language>JavaScript</language>
+  <offset>14</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/inspect-pycharm.mjs</file>
+  <line>108</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/inspect-pycharm.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>41</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/pack-submission.mjs</file>
+  <line>11</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/pack-submission.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>0</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/pack-submission.mjs</file>
+  <line>47</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/pack-submission.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;isSymbolicLink()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>isSymbolicLink</highlighted_element>
+  <language>JavaScript</language>
+  <offset>29</offset>
+  <length>14</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/pack-submission.mjs</file>
+  <line>77</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/pack-submission.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/pack-submission.mjs</file>
+  <line>77</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/pack-submission.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Missing import statement</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>36</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/pack-submission.mjs</file>
+  <line>197</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/pack-submission.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type process</description>
+  <highlighted_element>process</highlighted_element>
+  <language>JavaScript</language>
+  <offset>43</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/pack-submission.mjs</file>
+  <line>233</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/pack-submission.mjs" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Buffer</description>
+  <highlighted_element>Buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>28</offset>
+  <length>6</length>
+</problem>
+</problems>
