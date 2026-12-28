@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tools/film-frame.html</file>
+  <line>83</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/film-frame.html" />
+  <problem_class id="CssUnresolvedCustomProperty" severity="ERROR" attribute_key="ERRORS_ATTRIBUTES">Unresolved custom property</problem_class>
+  <description>Cannot resolve &lt;code&gt;--art&lt;/code&gt; custom property</description>
+  <highlighted_element>--art</highlighted_element>
+  <language>CSS</language>
+  <offset>24</offset>
+  <length>5</length>
+</problem>
+</problems>

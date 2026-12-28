@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tools/compare-craft.mjs</file>
+  <line>15</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/compare-craft.mjs" />
+  <problem_class id="ES6UnusedImports" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused import</problem_class>
+  <description>Unused import specifier HZ</description>
+  <highlighted_element>HZ</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>14</offset>
+  <length>2</length>
+</problem>
+</problems>

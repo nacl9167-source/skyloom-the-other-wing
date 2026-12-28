@@ -1,0 +1,50 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tests/craft.test.ts</file>
+  <line>20</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/craft.test.ts" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function addColorStop</description>
+  <highlighted_element>addColorStop</highlighted_element>
+  <language>JavaScript</language>
+  <offset>21</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/stage.mjs</file>
+  <line>20</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/stage.mjs" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function configurePreviewServer</description>
+  <highlighted_element>configurePreviewServer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>12</offset>
+  <length>22</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/loop-plan.mjs</file>
+  <line>36</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/loop-plan.mjs" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused constant loops</description>
+  <highlighted_element>loops</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/wing-audio.mjs</file>
+  <line>24</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-audio.mjs" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function configureServer</description>
+  <highlighted_element>configureServer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>6</offset>
+  <length>15</length>
+</problem>
+</problems>

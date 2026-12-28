@@ -1,0 +1,238 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M4.md</file>
+  <line>11</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M4.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Input | Seconds | Gates / knots | Solo | Duo | | --- | ---: | ---: | ---: | ---: | | [Hold Space](...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>462</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION.md</file>
+  <line>9</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Command | Observed outcome | | --- | --- | | `npm test` | 25 passes in two files, including the 15...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>561</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION.md</file>
+  <line>25</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Previous line | Ordinary solo + relay | Active solo + relay | Total gain | Mean absolute path gap ...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>312</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION.md</file>
+  <line>47</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| 1440 × 900 renderer | Wall seconds | Mean FPS | 95th percentile frame interval | Solo + relay | | ...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>277</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION.md</file>
+  <line>54</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Moment | Desktop | Portrait | | --- | --- | --- | | Title | [Home](snapshots/M1/desktop-01-title.p...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>938</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M2.md</file>
+  <line>19</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M2.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Command | Result | | --- | --- | | `npm test` | 35/35 in 4 files, including the original 25, seven...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>1166</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M2.md</file>
+  <line>37</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M2.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Incoming tape | Direct total | Wind-seeking total | Knots, direct → active | Mean vertical separat...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>277</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M2.md</file>
+  <line>49</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M2.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Build | FPS by trial | Median FPS | Median P95 interval | Intervals over 50 ms across 6,480 frames...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>245</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M2.md</file>
+  <line>58</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M2.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Build and device | Duration | FPS | P95 interval | Gates / knots | Solo + relay | | --- | ---: | -...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>414</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M2.md</file>
+  <line>71</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M2.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Geometry | Input and presentation | Export | | --- | --- | --- | | 1440 × 900, device scale 1 | En...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>235</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M2.md</file>
+  <line>84</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M2.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Event | Time | Verified state | | --- | --- | --- | | Launch | 00:04.000 | First control starts fl...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>715</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/COMPARE_M4_VS_C2.md</file>
+  <line>18</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/COMPARE_M4_VS_C2.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| 规则 | 同轨 Duo 范围 | 死按反超 | 不按反超 | 结论 | | --- | ---: | ---: | ---: | --- | | M4 回放 C2 边沿 | 0–300 | 0/4...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>270</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/COMPARE_M4_VS_C2.md</file>
+  <line>40</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/COMPARE_M4_VS_C2.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| 观察项 | M4 | 原 C | C2 | | --- | --- | --- | --- | | 首门或首针有分 | 243–315，共 73 个 | 155–243，共 89 个 | 142–...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>456</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/COMPARE_M4_VS_C2.md</file>
+  <line>52</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/COMPARE_M4_VS_C2.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| 同一示范前人下的策略 | Solo | Duo | 总分 | 完美共振 | | --- | ---: | ---: | ---: | ---: | | 原 C，贴近关门松手 | 8,860 | 7...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>322</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/COMPARE_M4_VS_C2.md</file>
+  <line>66</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/COMPARE_M4_VS_C2.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| 原 435 组 | 平均总分 | 最高总分 | 最多结或蝶 | Solo 入榜条数 | Duo 入榜条数 | | --- | ---: | ---: | ---: | ---: | ---: | ...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>214</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/COMPARE_M4_VS_C2.md</file>
+  <line>80</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/COMPARE_M4_VS_C2.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| 实时操作 | 耗时 | Solo / Duo | 纸蝶 | 完美共振 | 帧率 | | --- | ---: | ---: | ---: | ---: | ---: | | 键盘，第 3 针故意贪...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>254</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/COMPARE_M4_VS_C2.md</file>
+  <line>96</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/COMPARE_M4_VS_C2.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| 版本 | 局数 / 逐针事件 | 提示检查 | 零分局 / 榜单记录 | 副屏写入 | 清榜后录像 | | --- | ---: | ---: | ---: | ---: | ---: | | [...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>239</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M3.md</file>
+  <line>15</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M3.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Profile · charge / loss / reversal | Input set | Direct | Adaptive | Adaptive ahead by ≥3 knots | ...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>586</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M3.md</file>
+  <line>28</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M3.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Incoming path | Direct gates · solo · knots | Adaptive gates · solo · knots · total | | --- | --- ...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>264</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M3.md</file>
+  <line>51</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M3.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Adapter | Wall time | Frames/s | P95 gap | Gates / knots | Solo / duo | | --- | --- | --- | --- | ...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>241</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M3.md</file>
+  <line>58</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M3.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Case | Adapter | Baseline FPS | Current FPS | Change | P95 ms, old → new | | --- | --- | --- | ---...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>375</length>
+</problem>
+</problems>

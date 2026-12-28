@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/src/butterfly.ts</file>
+  <line>37</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/butterfly.ts" />
+  <problem_class id="JSSuspiciousNameCombination" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Suspicious variable/parameter name combination</problem_class>
+  <description>'x' should probably not be passed as parameter 'y'</description>
+  <highlighted_element>x</highlighted_element>
+  <language>TypeScript</language>
+  <offset>35</offset>
+  <length>1</length>
+</problem>
+</problems>
