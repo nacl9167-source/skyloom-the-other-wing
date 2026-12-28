@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>SKYLOOM · Recording stage</title>
+    <link rel="icon" href="data:," />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      body {
+        background: #06172c;
+        color: #f6fbff;
+        font-family: 'Segoe UI', sans-serif;
+        overflow: hidden;
+      }
+      #picture,
+      iframe,
+      section,
+      img {
+        position: absolute;
+        inset: 0;
+        border: 0;
+      }
+      #picture,
+      iframe,
+      section {
+        width: 1280px;
+        height: 656px;
+        overflow: hidden;
+      }
+      #wall {
+        left: 1280px;
+      }
+      [data-view='wall'] #wall {
+        left: 0;
+      }
+      [data-view='split'] #game {
+        width: 814px;
+      }
+      [data-view='split'] #wall {
+        left: 814px;
+        width: 466px;
+      }
+      [data-view='split'] #picture::after {
+        content: '';
+        position: absolute;
+        inset: 0 auto 0 813px;
+        width: 2px;
+        background: linear-gradient(transparent, #fff2bf, transparent);
+      }
+      section {
+        display: none;
+        isolation: isolate;
+      }
+      [data-view='cover'] #cover,
+      [data-view='poster'] #poster,
+      [data-view='proof'] #proof {
+        display: block;
+      }
+      #cover img {
+        width: 100%;
+        height: 720px;
+      }
+      #poster {
+        background: #051830;
+      }
+      #poster img {
+        display: block;
+        margin: auto;
+        height: 100%;
+        width: auto;
+        max-width: 100%;
+        box-shadow: 0 0 50px #071533;
+      }
+      #poster::before,
+      #proof::before {
+        content: '';
+        position: absolute;
+        inset: -7%;
+        z-index: -1;
+        background: var(--art, none) center/cover;
+        filter: blur(22px) saturate(1.8);
+        opacity: 0.45;
+      }
+      #proof {
+        background: linear-gradient(145deg, #062342, #072647 60%, #123147);
+        padding: 61px 86px;
+      }
+      #proof::before {
+        opacity: 0.16;
+        filter: blur(34px);
+      }
+      #proof header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: #ffe4a1;
+        font-size: 16px;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        font-weight: 600;
+      }
+      #proof header span {
+        font-size: 14px;
+        color: #b6dfef;
+        letter-spacing: 0.18em;
+      }
+      h2 {
+        font-size: 48px;
+        font-weight: 500;
+        letter-spacing: -0.025em;
+        margin-top: 12px;
+      }
+      h3 {
+        font-size: 21px;
+        font-weight: 400;
+        color: #c2e4fa;
+        margin-top: 10px;
+      }
+      #trials {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 62px;
+        margin: 32px 0 38px;
+      }
+      #trials article {
+        border-top: 1px solid #c7e5ff54;
+        padding-top: 18px;
+      }
+      #trials label,
+      .facts label {
+        display: block;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        font-size: 15px;
+        color: #bfdef6;
+      }
+      #trials div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      #trials .rows {
+        display: grid;
+        grid-template-columns: repeat(15, 1fr);
+        gap: 7px;
+        margin-right: 6px;
+      }
+      .rows i {
+        width: 8px;
+        height: 8px;
+        background: #5585a3;
+        transform: rotate(45deg);
+      }
+      .rows i.fault {
+        background: #ffae84;
+        box-shadow: 0 0 7px #ffaf6866;
+      }
+      .rows i.pass {
+        background: #75f6dc;
+        box-shadow: 0 0 8px #59ffd584;
+      }
+      #trials b {
+        font-size: 88px;
+        font-weight: 500;
+        letter-spacing: -0.06em;
+        color: #ffbc8a;
+      }
+      #trials article:last-child b {
+        color: #7effe9;
+      }
+      #trials small {
+        font-size: 36px;
+        color: #b5d0e4;
+        margin-left: 12px;
+        letter-spacing: 0;
+      }
+      .facts {
+        display: grid;
+        grid-template-columns: 1.4fr 1.1fr 1fr;
+        gap: 34px;
+        border-top: 1px solid #c7e5ff54;
+        padding-top: 24px;
+      }
+      .facts label {
+        letter-spacing: 0.1em;
+      }
+      .facts b {
+        font-size: 42px;
+        font-weight: 500;
+        color: #ffe4a0;
+      }
+      .facts p {
+        color: #d8edff;
+        font-size: 18px;
+      }
+      footer {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(100deg, #061d37, #071b34 60%, #0e2741);
+        border-top: 1px solid #79bffd55;
+        box-shadow: 0 -6px 18px #04255415;
+      }
+      #caption {
+        font-size: 22px;
+        font-weight: 500;
+        letter-spacing: 0.006em;
+        white-space: nowrap;
+      }
+      #section,
+      #brand {
+        position: absolute;
+        display: flex;
+        align-items: center;
+        font-weight: 650;
+        text-transform: uppercase;
+        letter-spacing: 0.17em;
+        font-size: 13px;
+        color: #ffe8ae;
+      }
+      #section {
+        left: 35px;
+        gap: 14px;
+      }
+      #section::before {
+        content: '';
+        width: 8px;
+        height: 8px;
+        border: 1px solid #fff4a7;
+        background: #efbd53;
+        transform: rotate(45deg);
+        box-shadow: 0 0 10px #ffde83ad;
+      }
+      #brand {
+        right: 33px;
+        color: #b8e9ff;
+        letter-spacing: 0.31em;
+      }
+      #elapsed {
+        position: absolute;
+        top: -2px;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        transform-origin: left;
+        background: linear-gradient(to right, #54ddff, #ffedb4);
+      }
+      #elapsed::after {
+        content: '';
+        position: absolute;
+        right: 0;
+        top: -1px;
+        width: 6px;
+        height: 4px;
+        background: #fff6ce;
+        box-shadow: 0 0 12px #fff4af;
+      }
+    </style>
+  </head>
+  <body data-view="game">
+    <div id="picture">
+      <iframe id="game" name="game" src="./" title="Pilot"></iframe>
+      <iframe id="wall" name="wall" src="./?board=live" title="Spectators"></iframe>
+      <section id="poster"><img alt="Saved poster" /></section>
+      <section id="proof">
+        <header>SKYLOOM <span>Local automated tests &nbsp; / &nbsp; Chrome + Node.js</span></header>
+        <h2>Can a stuck key beat a teammate?</h2>
+        <h3>Same pilot, same input. How often did a held key outscore a matching partner?</h3>
+        <div id="trials">
+          <article>
+            <label>Original wing rules</label>
+            <div>
+              <b id="before"></b>
+              <div class="rows"></div>
+            </div>
+          </article>
+          <article>
+            <label>The Other Wing</label>
+            <div>
+              <b id="after"></b>
+              <div class="rows"></div>
+            </div>
+          </article>
+        </div>
+        <div class="facts">
+          <article>
+            <label>Fixed rhythms ranked</label><b id="blind"></b>
+            <p>Across both daily boards</p>
+          </article>
+          <article>
+            <label>Offline booth test</label><b id="flights"></b>
+            <p>Consecutive flights</p>
+          </article>
+          <article>
+            <label>Live updates</label><b id="gates"></b>
+            <p>Stitches on the second tab</p>
+          </article>
+        </div>
+      </section>
+      <section id="cover"><img alt="SKYLOOM · The Other Wing" /></section>
+    </div>
+    <footer>
+      <i id="elapsed"></i>
+      <div id="section"></div>
+      <div id="caption"></div>
+      <div id="brand">Skyloom</div>
+    </footer>
+    <script>
+      const el = id => document.getElementById(id)
+      window.loadArt = async (name, data) => {
+        const img = document.querySelector('#' + name + ' img')
+        img.src = 'data:image/png;base64,' + data
+        await img.decode()
+        if (name === 'cover') document.body.style.setProperty('--art', 'url(' + img.src + ')')
+      }
+      window.proof = ({ before, after, blind, flights, gates }) => {
+        for (const [key, rows] of Object.entries({ before, after })) {
+          el(key).textContent = rows.filter(Boolean).length
+          const total = document.createElement('small')
+          total.textContent = '/ ' + rows.length
+          el(key).append(total)
+          for (const bad of rows) {
+            const i = document.createElement('i')
+            i.className = bad ? 'fault' : 'pass'
+            el(key).nextElementSibling.append(i)
+          }
+        }
+        el('blind').textContent = blind
+        el('flights').textContent = flights
+        el('gates').textContent = gates
+      }
+      window.slate = ({ view, cue, n, total, part }) => {
+        if (document.body.dataset.view !== view) document.body.dataset.view = view
+        const caption = el('caption')
+        if (caption.textContent !== cue[2]) {
+          caption.textContent = cue[2]
+          el('section').textContent = cue[3]
+          const box = caption.getBoundingClientRect()
+          if (
+            box.left <= el('section').getBoundingClientRect().right + 12 ||
+            box.right >= el('brand').getBoundingClientRect().left - 12
+          )
+            throw Error('Caption does not fit ' + cue[2])
+        }
+        el('elapsed').style.transform = 'scaleX(' + (n + 1) / total + ')'
+        if (view === 'poster')
+          el('poster').querySelector('img').style.transform = 'scale(' + (0.95 + 0.05 * part) + ')'
+        if (view === 'cover')
+          el('cover').querySelector('img').style.transform = 'scale(' + (1 + 0.016 * part) + ')'
+      }
+    </script>
+  </body>
+</html>
