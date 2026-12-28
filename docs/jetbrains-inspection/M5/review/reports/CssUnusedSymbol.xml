@@ -1,0 +1,290 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>9</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector retry is never used</description>
+  <highlighted_element>#retry</highlighted_element>
+  <language>CSS</language>
+  <offset>31</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>10</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector restart is never used</description>
+  <highlighted_element>#restart</highlighted_element>
+  <language>CSS</language>
+  <offset>29</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>166</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector pulse is never used</description>
+  <highlighted_element>.pulse</highlighted_element>
+  <language>CSS</language>
+  <offset>9</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>382</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector holding is never used</description>
+  <highlighted_element>.holding</highlighted_element>
+  <language>CSS</language>
+  <offset>11</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>467</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector unearned is never used</description>
+  <highlighted_element>.unearned</highlighted_element>
+  <language>CSS</language>
+  <offset>7</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>508</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector personal is never used</description>
+  <highlighted_element>.personal</highlighted_element>
+  <language>CSS</language>
+  <offset>7</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>524</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector closeBoard is never used</description>
+  <highlighted_element>#closeBoard</highlighted_element>
+  <language>CSS</language>
+  <offset>12</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>525</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector boardHead is never used</description>
+  <highlighted_element>.boardHead</highlighted_element>
+  <language>CSS</language>
+  <offset>8</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>542</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector racing is never used</description>
+  <highlighted_element>.racing</highlighted_element>
+  <language>CSS</language>
+  <offset>16</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>542</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector boardHead is never used</description>
+  <highlighted_element>.boardHead</highlighted_element>
+  <language>CSS</language>
+  <offset>25</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>550</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector wallBrand is never used</description>
+  <highlighted_element>.wallBrand</highlighted_element>
+  <language>CSS</language>
+  <offset>12</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>664</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector tied is never used</description>
+  <highlighted_element>.tied</highlighted_element>
+  <language>CSS</language>
+  <offset>11</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>670</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector passed is never used</description>
+  <highlighted_element>.passed</highlighted_element>
+  <language>CSS</language>
+  <offset>11</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>1033</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector urgent is never used</description>
+  <highlighted_element>.urgent</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>1038</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector urgent is never used</description>
+  <highlighted_element>.urgent</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>1055</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector mended is never used</description>
+  <highlighted_element>.mended</highlighted_element>
+  <language>CSS</language>
+  <offset>10</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>1072</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector symmetric is never used</description>
+  <highlighted_element>.symmetric</highlighted_element>
+  <language>CSS</language>
+  <offset>12</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>1084</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector chargeLabel is never used</description>
+  <highlighted_element>#chargeLabel</highlighted_element>
+  <language>CSS</language>
+  <offset>27</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/relay.css</file>
+  <line>1170</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/relay.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector bar is never used</description>
+  <highlighted_element>#bar</highlighted_element>
+  <language>CSS</language>
+  <offset>21</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>390</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector boardButton is never used</description>
+  <highlighted_element>#boardButton</highlighted_element>
+  <language>CSS</language>
+  <offset>19</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>467</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector hit is never used</description>
+  <highlighted_element>.hit</highlighted_element>
+  <language>CSS</language>
+  <offset>10</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>470</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector knot is never used</description>
+  <highlighted_element>.knot</highlighted_element>
+  <language>CSS</language>
+  <offset>10</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/film-frame.html</file>
+  <line>57</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/film-frame.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector cover is never used</description>
+  <highlighted_element>#cover</highlighted_element>
+  <language>CSS</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/film-frame.html</file>
+  <line>158</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/film-frame.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector fault is never used</description>
+  <highlighted_element>.fault</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem></problems>
