@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#091b33" />
+    <link rel="icon" href="./src/wing.svg" />
+    <title>SKYLOOM · The Other Wing</title>
+  </head>
+  <body data-mode="home">
+    <main id="stage">
+      <canvas id="view" aria-label="Sky flight"></canvas>
+      <header id="bar">
+        <div class="source" id="windSource">
+          <i data-icon="wind"></i>
+          <div><small data-zh="左翼来自">Left wing by</small><strong id="pilot"></strong></div>
+        </div>
+        <div class="numbers" id="scores">
+          <div><small data-zh="个人金星">Solo Stars</small><strong id="solo">0</strong></div>
+          <div><small data-zh="双人接力">Duo Relay</small><strong id="relay">0</strong></div>
+        </div>
+        <nav>
+          <button id="restart" class="glass round" aria-keyshortcuts="R"><i data-icon="replay"></i></button>
+          <button id="language" class="glass" aria-label="Switch language / 切换语言">
+            <span>EN</span><b></b><span>中</span>
+          </button>
+          <button id="sound" class="glass round"><i data-icon="sound"></i></button>
+        </nav>
+      </header>
+
+      <section id="intro">
+        <div class="identity">
+          <div class="eyebrow">
+            <b></b><span data-zh="另一只翅膀 · 九针合蝶">The other wing · Nine stitches</span><b></b>
+          </div>
+          <h1 aria-label="SKYLOOM">
+            <svg viewBox="0 0 788 112" fill="currentColor" aria-hidden="true">
+              <path
+                d="M86 13C71 5 59 2 44 2 18 2 4 13 4 32c0 20 17 26 40 30 21 4 31 7 31 18 0 12-12 17-29 17-15 0-28-5-39-15L0 93c12 11 28 17 46 17 27 0 44-11 44-31 0-19-16-26-41-31-21-4-30-7-30-17 0-11 11-16 25-16 13 0 24 3 35 10Z"
+              />
+              <path d="M114 5h15v49l53-49h20l-49 45 52 57h-20l-43-47-13 12v35h-15Z" />
+              <path d="M214 5h18l34 48 34-48h17l-44 62v40h-15V67Z" />
+              <path d="M337 5h15v89h63l-8 13h-70Z" />
+              <g fill="none" stroke="currentColor" stroke-width="14">
+                <circle cx="481" cy="56" r="46.5" />
+                <circle cx="601" cy="56" r="46.5" />
+              </g>
+              <path d="M678 107V5h16l39 57 39-57h16v102h-15V29l-40 56-40-56v78Z" />
+              <path d="M541 0l3 14 10 3-10 3-3 14-3-14-10-3 10-3Z" fill="#fff0bb" />
+            </svg>
+          </h1>
+          <p id="pitch" data-zh="照着上一棒的蓝翼，画出金翼合成纸蝶。">
+            Match the blue wing to make a butterfly.
+          </p>
+        </div>
+        <div class="invitation">
+          <button class="primary" id="fly">
+            <i data-icon="wing"></i><span data-zh="按住画翼起飞">Hold to Draw Your Wing</span>
+          </button>
+          <p class="hint">
+            <kbd data-zh="空格">Space</kbd> <span data-zh="按住兜蓝星">Loop the blue star</span><em>·</em
+            ><span data-zh="环变金就松手">Gold ring? Let go!</span>
+          </p>
+        </div>
+      </section>
+
+      <section id="transfer">
+        <div class="handoffTop">
+          <small id="handoffTag" data-zh="交棒 · 金翼化作蓝翼">Handoff · Gold becomes blue</small>
+          <h2 id="partners"></h2>
+          <p id="handoffRule" data-zh="上一棒画的金翼，现在就是你的蓝翼；沿着它画出你的金翼，两翼合蝶。">
+            Their gold wing is now your blue wing. Trace it in gold to fold a butterfly.
+          </p>
+          <p id="handoffAction" data-zh="用金线兜住蓝星，亮金时松手收针。">
+            Loop their blue star. Release on gold.
+          </p>
+        </div>
+        <div class="launchPad">
+          <button id="launch" class="primary">
+            <i data-icon="wing"></i><span data-zh="按住画翼起飞">Hold to Draw Your Wing</span>
+          </button>
+          <p class="hint">
+            <kbd data-zh="空格">Space</kbd> <span data-zh="按住兜蓝星">Loop the blue star</span><em>·</em
+            ><span data-zh="环变金就松手">Gold ring? Let go!</span>
+          </p>
+        </div>
+      </section>
+      <section id="flightHud">
+        <div id="leg"></div>
+        <div id="chain">
+          <div id="combo"></div>
+          <small id="knots"></small>
+        </div>
+        <div id="callout" hidden><strong id="impact"></strong><span id="bonus"></span></div>
+        <div id="progress" aria-label="Stitches"></div>
+        <div id="auto"><i></i><span data-zh="自动演示">Attract mode</span></div>
+        <div id="meter">
+          <div><i data-icon="wing"></i><span id="chargeLabel"></span><b id="percent"></b></div>
+          <div class="track">
+            <div id="level"></div>
+            <em id="threshold"></em>
+          </div>
+        </div>
+      </section>
+
+      <section id="finish">
+        <div id="results">
+          <canvas id="print" aria-label="Sky Loom Poster"></canvas>
+          <div id="flightCard">
+            <div id="scoreCard">
+              <div class="scoreHead">
+                <small data-zh="本局总分">Flight total</small><strong id="total"></strong>
+              </div>
+              <div class="rankLine solo">
+                <div><small data-zh="个人金星榜">Solo Stars</small><b id="soloRank"></b></div>
+                <span id="soloGap"></span>
+              </div>
+              <div class="rankLine duo">
+                <div><small data-zh="双人接力榜">Duo Relay</small><b id="duoRank"></b></div>
+                <span id="duoGap"></span>
+              </div>
+            </div>
+            <div id="takeaway">
+              <button id="qrTap"><canvas id="code" aria-label="Score QR"></canvas></button>
+              <div>
+                <b data-zh="扫码带走">Scan to keep</b><span id="codeTitle"></span
+                ><button id="switchCode" hidden></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="inviteWing" data-zh="我折好了左翼，你能让它飞起来吗？">
+          I folded the left wing. Can you make it fly?
+        </div>
+        <div class="actions">
+          <button id="export" class="glass">
+            <i data-icon="save"></i><span data-zh="保存高清 PNG">Save PNG</span>
+          </button>
+          <button id="next" class="primary">
+            <span id="nextLabel">Next flight</span><i data-icon="arrow"></i>
+          </button>
+        </div>
+      </section>
+      <footer>
+        <button class="textAction" id="boardButton">
+          <i data-icon="cup"></i><span data-zh="今日排行">Daily board</span>
+        </button>
+        <button class="textAction" id="retry" aria-keyshortcuts="R">
+          <i data-icon="replay"></i><span data-zh="同翼再来一局">Retry this wing</span>
+        </button>
+        <span id="duration" data-zh="两位飞行员 · 36 秒">Two pilots · 36 seconds</span>
+      </footer>
+      <div id="toast" role="status" hidden></div>
+    </main>
+
+    <dialog id="board">
+      <div class="cap">
+        <strong class="wallOnly wallBrand"><i data-icon="wing"></i>SKYLOOM</strong>
+        <span data-zh="本机 · 今日">Local · Today</span
+        ><button aria-label="Close" class="round" id="closeBoard"><i data-icon="close"></i></button>
+      </div>
+      <div class="boardHead">
+        <h2 data-zh="今日排行">Daily board</h2>
+        <time class="wallOnly" id="wallDate"></time>
+      </div>
+      <section id="cast" class="wallOnly" hidden>
+        <div class="castRibbon">
+          <span id="onAir"></span><strong id="castPair"></strong><span id="castStage"></span>
+        </div>
+        <div id="castGate"></div>
+        <div id="castTrack"></div>
+        <div class="castStats">
+          <div><small data-zh="连击倍率">Multiplier</small><strong id="castCombo"></strong></div>
+          <div><small data-zh="双人纸蝶">Butterflies</small><strong id="castKnots"></strong></div>
+          <div><small data-zh="接力分">Duo Relay</small><strong id="castRelay"></strong></div>
+        </div>
+        <div id="castFinal"></div>
+      </section>
+      <div id="lists">
+        <section>
+          <h3 data-zh="个人金星榜">Solo Stars</h3>
+          <table>
+            <tbody id="soloRows"></tbody>
+          </table>
+          <p class="invite" id="soloEmpty" data-zh="兜住金星并收针，抢占榜首">
+            Stitch a gold star to claim #1
+          </p>
+        </section>
+        <section>
+          <h3 data-zh="双人接力榜">Duo Relay</h3>
+          <table>
+            <tbody id="duoRows"></tbody>
+          </table>
+          <p class="invite" id="duoEmpty" data-zh="合成纸蝶，抢占榜首">Fold a butterfly to claim #1</p>
+        </section>
+      </div>
+      <div class="wallOnly wallTail">
+        <strong data-zh="上一棒">Last flight</strong><span id="latest" aria-live="polite"></span>
+      </div>
+    </dialog>
+    <dialog id="ops">
+      <div class="cap">
+        <span data-zh="展台运营">Booth controls</span
+        ><button class="round" id="closeOps" aria-label="Close"><i data-icon="close"></i></button>
+      </div>
+      <button id="debugButton" class="glass">
+        <i data-icon="replay"></i><span data-zh="回放与物理调试器">Replay &amp; Physics Inspector</span>
+      </button>
+      <a id="project" href="?board=live" target="_blank" rel="noopener"
+        ><span data-zh="打开观众副屏">Open spectator display</span><i>↗</i></a
+      >
+      <button id="reset" class="glass" data-zh="长按 2 秒清空双榜">Hold 2 s to clear both boards</button>
+      <p data-zh="仅清空今日榜单，保留录像及交棒。">Today’s rankings only. Replays and the handoff stay.</p>
+    </dialog>
+    <dialog id="scan">
+      <div class="cap">
+        <span id="scanLabel"></span
+        ><button class="round" id="closeScan" aria-label="Close"><i data-icon="close"></i></button>
+      </div>
+      <canvas id="bigCode"></canvas>
+      <p id="scanCaption"></p>
+    </dialog>
+
+    <aside id="inspector" hidden>
+      <div class="cap">
+        <span data-zh="回放与物理调试器">Replay &amp; Physics Inspector</span
+        ><button aria-label="Close" class="round" id="closeDebug"><i data-icon="close"></i></button>
+      </div>
+      <details id="trials">
+        <summary><span data-zh="本地试玩统计">Local playtests</span> <b id="plays"></b></summary>
+        <dl id="trialRows"></dl>
+        <div>
+          <small id="localOnly"></small><button id="clearTrials" data-zh="清空统计">Clear stats</button>
+        </div>
+      </details>
+      <select id="recording" aria-label="Recording"></select>
+      <div class="data"><span id="stamp"></span><span id="tick"></span></div>
+      <input type="range" id="scrub" min="0" max="4320" step="1" value="0" aria-label="Frame" />
+      <div class="transport">
+        <button id="back" aria-label="Previous frame"><i data-icon="back"></i></button>
+        <button id="play" aria-label="Play or pause"><i data-icon="play"></i></button>
+        <button id="step" aria-label="Next frame"><i data-icon="step"></i></button>
+        <select id="speed" aria-label="Playback rate">
+          <option>0.25×</option>
+          <option>0.5×</option>
+          <option selected>1×</option>
+          <option>2×</option>
+          <option>4×</option>
+        </select>
+      </div>
+      <div class="data" id="telemetry"></div>
+      <div class="legend">
+        <span data-zh="对比轨迹">Adjusted</span><span data-zh="闭合区">Gate</span
+        ><span data-zh="共生星">Twin star</span>
+      </div>
+      <div class="sectionTitle">
+        <span data-zh="物理参数">Physics</span><button id="defaults" data-zh="还原">Restore</button>
+      </div>
+      <div class="tune">
+        <label
+          ><span data-zh="回弹">Spring</span
+          ><input id="gravity" type="range" min=".3" max="1.5" step=".01" /><output></output
+        ></label>
+        <label
+          ><span data-zh="外拉">Pull</span
+          ><input id="lift" type="range" min=".3" max="1.5" step=".01" /><output></output
+        ></label>
+        <label
+          ><span data-zh="响应">Ease</span
+          ><input id="flow" type="range" min="0" max="2" step=".01" /><output></output
+        ></label>
+      </div>
+      <button id="compare" data-zh="同一操作对比轨迹">Compare same input</button>
+      <div id="delta"></div>
+      <button class="glass" id="diagnose" data-zh="旧版过门回归测试">Earlier gate game regression</button>
+    </aside>
+    <dialog id="lab">
+      <div class="cap">
+        <span data-zh="接力策略反证 · 固定输入">Relay check · Fixed controls</span
+        ><button class="round" id="closeLab" aria-label="Close"><i data-icon="close"></i></button>
+      </div>
+      <h2 data-zh="只瞄门心，能白拿几次高分？">How often does aiming alone win?</h2>
+      <p data-zh="同一批 35 条来风 · 直接瞄门获得 8–9 个彩结的次数">
+        Same 35 incoming trails · Flights with 8–9 knots on a direct line
+      </p>
+      <div class="compareRow">
+        <div><small data-zh="原始蓄风">Original</small><strong id="beforeFree"></strong></div>
+        <div id="oldBars" class="bars"></div>
+      </div>
+      <div class="compareRow">
+        <div><small data-zh="交棒窗口">Handoff window</small><strong id="afterFree"></strong></div>
+        <div id="newBars" class="bars"></div>
+      </div>
+      <div id="chaseResult"></div>
+      <p data-zh="仅在明亮区段蓄风。提前扣除到门前的损耗，再亮灯。">
+        Charge inside the bright lane. Subtract the remaining decay before lighting the wings.
+      </p>
+    </dialog>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

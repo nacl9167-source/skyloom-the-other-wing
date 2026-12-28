@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.tmp/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+work/
+.playwright/
+*.local
+# Share team run configurations, keep per-user IDE settings local
+.idea/*
+!.idea/runConfigurations/
+!.idea/inspectionProfiles/
+# Built from the tracked delivery and game files
+deliverables/*.zip
+deliverables/*.zip.sha256
+deliverables/Gallery/*
+!deliverables/Gallery/01-symmetry-loop.gif
+!deliverables/Gallery/02-clutch-rescue.gif
+!deliverables/Gallery/03-finale-poster.gif
+deliverables/docs/
+deliverables/SHA256SUMS.txt

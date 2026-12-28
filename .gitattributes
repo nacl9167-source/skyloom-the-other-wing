@@ -1,0 +1,51 @@
+*.png binary
+*.gif binary
+*.webm binary
+*.mp4 binary
+*.zip binary
+*.mjs text eol=lf
+README.md text eol=lf
+SPEC.md text eol=lf
+docs/AI_SHOWCASE.md text eol=lf
+docs/DEVPOST_SUBMISSION.md text eol=lf
+docs/JETBRAINS_5_MIN.md text eol=lf
+docs/SUBMISSION_GUIDE.md text eol=lf
+docs/VERIFICATION*.md text eol=lf
+docs/COMPARE_M4_VS_C2.md text eol=crlf
+docs/evidence/M5/*.json text eol=lf
+docs/evidence/M6/*.json text eol=lf
+deliverables/*.html text eol=lf
+deliverables/*.txt text eol=lf
+deliverables/*.sha256 text eol=lf
+deliverables/docs/** -text
+deliverables/docs/jetbrains-inspection/M5/*/console.txt whitespace=cr-at-eol,-blank-at-eof
+deliverables/docs/jetbrains-inspection/M6/*/console.txt whitespace=cr-at-eol,-blank-at-eof
+*.srt text eol=lf
+index.html text eol=lf
+src/*.svg text eol=lf
+src/*.ts text eol=lf
+src/*.css text eol=lf
+public/qr-license.txt text eol=lf
+*.cmd text eol=crlf
+# Preserve the input fingerprints in the archived PyCharm reports on Windows.
+.gitattributes text eol=lf
+.gitignore text eol=lf
+.prettierrc text eol=lf
+LICENSE text eol=lf
+package.json text eol=lf
+package-lock.json text eol=lf
+tsconfig.json text eol=lf
+vite.config.ts text eol=lf
+tests/*.ts text eol=lf
+tools/*.html text eol=lf
+.idea/runConfigurations/*.xml text eol=lf
+.idea/inspectionProfiles/SKYLOOM.xml text eol=lf
+docs/jetbrains-inspection/** -text
+docs/jetbrains-inspection/*/console.txt whitespace=cr-at-eol,-blank-at-eof
+docs/jetbrains-inspection/M5/*/console.txt whitespace=cr-at-eol,-blank-at-eof
+docs/jetbrains-inspection/M6/*/console.txt whitespace=cr-at-eol,-blank-at-eof
+# Keep the IDE's generated rule catalogs verbatim and out of code diffs.
+docs/jetbrains-inspection/M5/*/reports/.descriptions.xml -diff
+deliverables/docs/jetbrains-inspection/M5/*/reports/.descriptions.xml -diff
+docs/jetbrains-inspection/M6/*/reports/.descriptions.xml -diff
+deliverables/docs/jetbrains-inspection/M6/*/reports/.descriptions.xml -diff
