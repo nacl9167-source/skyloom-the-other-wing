@@ -1,0 +1,1236 @@
+/* Flight and handoff */
+#duration {
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  color: #e4f4ff;
+  text-shadow: 0 2px 8px #163259;
+}
+body:not([data-mode='handoff']) #transfer,
+body:not([data-mode='result']) #retry,
+body:not([data-mode='play']) #restart,
+body:is([data-mode='play'], [data-mode='result']) #duration,
+[data-mode='auto'] :is(#chain, #leg) {
+  display: none;
+}
+#transfer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  text-align: center;
+}
+.handoffTop,
+.launchPad {
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+.handoffTop {
+  top: clamp(72px, 10.6vh, 110px);
+  padding-inline: 16px;
+  text-shadow: 0 2px 12px #032d5d;
+}
+.handoffTop small {
+  color: #ffe4a6;
+  letter-spacing: 0.22em;
+}
+.handoffTop h2 {
+  background: linear-gradient(105deg, #ffe3a5 25%, white 49%, #b6f2ff 72%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 2px 7px #103162a6);
+  margin: 0.7vh 0 0.85vh;
+  font-size: clamp(28px, min(4.6vw, 7vh), 76px);
+  font-weight: 450;
+  letter-spacing: 0.075em;
+}
+.handoffTop p {
+  letter-spacing: 0.015em;
+  font-size: clamp(13px, 1.24vw, 20px);
+  line-height: 1.4;
+  text-wrap: balance;
+}
+#handoffRule {
+  max-width: min(92vw, 720px);
+  margin: 0 auto 0.85vh;
+  color: #def5ff;
+}
+#handoffAction {
+  display: inline-block;
+  max-width: min(92vw, 740px);
+  margin: 0 auto;
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1px solid #ffe49c73;
+  background: linear-gradient(120deg, #092c58db, #133c6bcc);
+  color: #fff2be;
+  font-weight: 600;
+  box-shadow: 0 6px 20px #031d4266;
+}
+#handoffAction[data-state='zero'] {
+  border-color: #9df5ff80;
+  color: #e9ffff;
+}
+#handoffAction[data-state='retry'] {
+  border-color: #9fd7ff70;
+  color: #e5f5ff;
+}
+.launchPad {
+  bottom: 13%;
+}
+.launchPad .hint {
+  margin-top: 2.1vh;
+}
+#launch {
+  pointer-events: auto;
+  touch-action: none;
+}
+#leg,
+#chain,
+#callout {
+  text-shadow: 0 2px 6px #042854;
+  position: absolute;
+  font-variant-numeric: tabular-nums;
+}
+#leg {
+  top: calc(3.9vh - 9px);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #ceeeff;
+}
+#leg.final {
+  color: #ffe393;
+}
+#chain {
+  right: var(--p);
+  bottom: max(env(safe-area-inset-bottom), clamp(17px, 3.7vh, 60px));
+  text-align: right;
+}
+#combo {
+  font-weight: 600;
+  color: #fff0bd;
+  font-size: clamp(19px, 2.1vw, 30px);
+}
+#knots {
+  font-weight: 550;
+}
+#callout {
+  left: 50%;
+  top: calc(4.2vh + 50px);
+  text-align: center;
+  will-change: transform, opacity;
+  white-space: nowrap;
+}
+#impact {
+  font-size: clamp(22px, 2.55vw, 46px);
+  font-weight: 650;
+  letter-spacing: 0.015em;
+  color: white;
+  line-height: 1.16;
+  margin: 0 0 3px;
+}
+#bonus {
+  font-size: clamp(16px, 1.48vw, 25px);
+  color: white;
+  font-weight: 580;
+}
+[data-kind='relay'] #impact,
+.sprint #castGate {
+  background: linear-gradient(100deg, #9bf7ff, #dbd2ff 40%, #ffd3ca 74%, #fff2a6);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 2px 5px #092652bd);
+}
+[data-kind='miss'] #impact {
+  color: #ffb39c;
+}
+[data-kind='core'] #impact {
+  color: #ffe3a5;
+}
+#progress i.miss {
+  border-color: #ff967f;
+  background: #944c59;
+}
+#progress {
+  padding: 0 7px;
+}
+#progress:before {
+  left: 7px;
+  right: 7px;
+  width: auto;
+}
+#progress i:last-child {
+  scale: 1.23;
+}
+#level {
+  transform-origin: left center;
+}
+#meter .track {
+  background: #0c2d5599;
+}
+#meter.ready #level {
+  background: linear-gradient(90deg, #ffd18a, #fff7ca);
+}
+:lang(zh) #leg {
+  letter-spacing: 0.13em;
+}
+/* End card */
+#finish {
+  background: linear-gradient(135deg, #061b398a, #0c305172);
+  gap: 3.2vh;
+}
+#results {
+  display: flex;
+  gap: clamp(18px, 2.1vw, 40px);
+  align-items: stretch;
+  justify-content: center;
+}
+#results #print {
+  width: min(61vw, 88vh);
+  height: auto;
+  aspect-ratio: 1200/760;
+  align-self: center;
+}
+#flightCard {
+  pointer-events: auto;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(13px, 2.35vh, 36px);
+  width: clamp(255px, 23vw, 420px);
+  padding: min(2.6vh, 2vw);
+  border: var(--rim);
+  border-radius: 20px;
+  background: linear-gradient(145deg, #133b68f0, #051d3bec);
+  box-shadow: 0 18px 48px #05295652;
+}
+#scoreCard {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(10px, 1.7vh, 28px);
+}
+#scoreCard small {
+  font-size: clamp(11px, 1.4vh, 16px);
+  color: var(--frost);
+  letter-spacing: 0.115em;
+}
+.scoreHead strong {
+  font-size: clamp(35px, 6.2vh, 80px);
+  font-weight: 500;
+  margin-top: 0.18em;
+  line-height: 1.05;
+}
+.rankLine {
+  border-top: 1px solid #a9e4ff40;
+  padding-top: 1.25vh;
+  display: flex;
+  flex-direction: column;
+}
+.rankLine > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+#scoreCard .solo :is(small, b) {
+  color: #ffe5ae;
+}
+.rankLine b {
+  font-weight: 600;
+  color: var(--frost);
+  font-size: clamp(17px, 2.25vh, 27px);
+}
+.rankLine span,
+#takeaway span {
+  display: block;
+  font-size: clamp(13px, 1.6vh, 17px);
+  color: #f1f8ff;
+  margin-top: 4px;
+}
+.rankLine span {
+  line-height: 1.32;
+  text-wrap: balance;
+}
+:lang(zh) .rankLine span {
+  max-width: 15em;
+  word-break: keep-all;
+}
+.rankLine .best {
+  color: #ffeaaf;
+  font-weight: 650;
+}
+.rankLine .best:before {
+  content: '✦';
+  margin-right: 0.45em;
+  text-shadow: 0 0 9px #ffc758;
+}
+.duo .best {
+  color: #a4fff3;
+}
+.retry #next {
+  box-shadow:
+    0 0 0 4px #ffe6ad26,
+    0 3px 32px #ffce7b59;
+}
+#takeaway {
+  display: flex;
+  gap: clamp(11px, 1.18vw, 26px);
+  align-items: center;
+}
+#qrTap {
+  width: min(14.4vh, 9.9vw);
+  flex-shrink: 0;
+  background: white;
+  border-radius: 7px;
+  overflow: hidden;
+}
+#takeaway b {
+  font-size: clamp(14px, 1.76vh, 20px);
+}
+#takeaway span {
+  color: #baddfa;
+  font-size: clamp(12px, 1vw, 16px);
+}
+#switchCode {
+  font-size: 13px;
+  color: #a0f8ff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  white-space: normal;
+  text-align: left;
+  margin-top: 9px;
+}
+#code,
+#bigCode {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  image-rendering: pixelated;
+}
+#scan {
+  width: min(92vw, 76vh, 570px);
+}
+#bigCode {
+  margin-block: 15px;
+}
+#scan p {
+  color: var(--frost);
+  font-size: 15px;
+}
+#ops {
+  width: min(425px, 94vw);
+}
+#ops :is(.glass, #project) {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  font-size: 15px;
+  color: white;
+  margin-top: 17px;
+}
+#ops #reset {
+  position: relative;
+  overflow: hidden;
+  color: #ffd6cc;
+}
+#ops #reset.holding:before {
+  content: '';
+  inset: 0;
+  background: #ff98753b;
+  position: absolute;
+  animation: clear 2s linear;
+  transform-origin: left;
+}
+@keyframes clear {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+#ops p {
+  font-size: 13px;
+  color: #b2cadf;
+  text-align: center;
+  margin-top: 16px;
+}
+#project {
+  text-decoration: none;
+}
+#project i {
+  font-style: normal;
+}
+#diagnose {
+  font-size: 14px;
+  color: var(--frost);
+  border-radius: 10px;
+  height: 39px;
+}
+#lab {
+  width: min(730px, 94vw);
+  padding: clamp(19px, 3vw, 38px);
+}
+#lab h2 {
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+#lab p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #c9e5fa;
+}
+#chaseResult {
+  color: #adf7e6;
+  letter-spacing: 0.01em;
+  font-size: 21px;
+  margin: 20px 0 12px;
+  font-weight: 600;
+}
+.compareRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 19px 0;
+  border-bottom: 1px solid #bddeff48;
+}
+.compareRow strong {
+  font-size: clamp(21px, 2.7vw, 36px);
+  font-weight: 500;
+  letter-spacing: 0.03em;
+}
+.compareRow small {
+  font-size: 11px;
+}
+.bars {
+  height: 85px;
+  display: flex;
+  flex: 1;
+  gap: clamp(2px, 0.37vw, 6px);
+  align-items: end;
+  margin-left: 32px;
+  max-width: 70%;
+}
+.bars i {
+  min-width: 1px;
+  flex: 1;
+  width: auto;
+  background: #82cfff;
+  border-radius: 2px;
+}
+.bars i.unearned {
+  background: linear-gradient(#ffb690, #f88084);
+}
+#newBars i {
+  background: #a0ffe1;
+}
+/* Daily boards and read-only wall */
+#board {
+  width: min(93vw, 810px);
+  padding: clamp(18px, 2.65vw, 38px);
+}
+#lists {
+  display: grid;
+  grid-template-columns: 1fr 1.09fr;
+  gap: 4%;
+}
+#lists section {
+  min-width: 0;
+}
+#lists h3 {
+  letter-spacing: 0.05em;
+  font-size: 17px;
+  color: #ffe5af;
+  margin: 0 0 8px;
+}
+#lists section + section h3,
+#duoRows td:last-child {
+  color: #a5faff;
+}
+#lists td {
+  font-variant-numeric: tabular-nums;
+}
+#lists td:first-child {
+  color: #a7cde8;
+  font-size: 0.82em;
+  width: 15%;
+}
+#lists td:nth-child(2) {
+  text-align: left;
+  white-space: nowrap;
+}
+#lists .personal {
+  background: linear-gradient(90deg, #8ae3ff00, #8ae3ff19, #8ae3ff00);
+}
+#lists .personal td:nth-child(2) {
+  font-weight: 650;
+}
+#lists .invite {
+  margin: 0;
+  padding: 0.85em 0;
+  color: #d6edff;
+  border-top: 1px solid #c3e7ff36;
+  font-size: clamp(13px, min(1.55vw, 2vh), 30px);
+  line-height: 1.4;
+}
+.wallOnly,
+.projecting #stage > :not(#view),
+.projecting #closeBoard,
+.racing .boardHead,
+.racing .wallTail {
+  display: none;
+}
+.projecting #board {
+  width: min(92vw, 136vh);
+  max-height: 97vh;
+  border-radius: 26px;
+  padding: min(4.5vh, 4vw);
+  background: linear-gradient(125deg, #08294bd9, #0a2040f7);
+  font-variant-numeric: tabular-nums;
+}
+.projecting dialog::backdrop {
+  backdrop-filter: none;
+  background: linear-gradient(#051e4036, #04245c27);
+}
+.projecting .wallOnly,
+.projecting:not(.racing) .boardHead,
+.castRibbon,
+.castStats,
+#castTrack {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.projecting .wallBrand {
+  gap: 10px;
+  font-size: clamp(18px, min(2.3vw, 3vh), 38px);
+  letter-spacing: 0.14em;
+}
+.wallBrand i {
+  width: 1.16em;
+}
+.projecting .cap > span {
+  font-size: clamp(10px, min(1.43vw, 1.8vh), 24px);
+  color: var(--frost);
+}
+.projecting :is(.boardHead h2, .boardHead time) {
+  margin: 1.5vh 0 2.2vh;
+}
+.projecting #lists h3 {
+  font-size: clamp(14px, min(2vw, 2.4vh), 40px);
+}
+.projecting #lists td {
+  font-size: clamp(14px, min(1.8vw, 2.45vh), 33px);
+  padding: 0.84vh 0.1vw;
+}
+.projecting .wallTail {
+  margin-top: 2.5vh;
+  gap: 10px;
+}
+.wallTail #latest {
+  color: var(--frost);
+}
+.projecting.racing #board {
+  width: min(94vw, 148vh);
+  padding: 3vh 4vw;
+}
+.projecting.racing .wallTail {
+  display: none;
+}
+.racing #lists {
+  border-top: 1px solid #aff0ff4a;
+  padding-top: 2.5vh;
+  margin-top: 2.5vh;
+}
+.racing #lists td {
+  padding: 0.56vh 0.1vw;
+  font-size: clamp(14px, min(1.43vw, 2.15vh), 29px);
+}
+#cast {
+  flex-direction: column;
+  gap: 1.65vh;
+  margin-top: 2.35vh;
+}
+.castRibbon {
+  width: 100%;
+  color: #bce8ff;
+  text-align: center;
+  letter-spacing: 0.135em;
+  font-weight: 600;
+}
+.castRibbon > span {
+  flex: 1;
+  text-align: left;
+  font-size: min(1.4vw, 2vh);
+}
+#onAir:before {
+  content: '';
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  background: #9affce;
+  box-shadow: 0 0 12px #79fdba;
+  border-radius: 50%;
+  margin-right: 0.6em;
+}
+#castPair {
+  font-size: clamp(20px, min(3.2vw, 4.6vh), 68px);
+  letter-spacing: 0.07em;
+  color: #e8f6ff;
+  font-weight: 500;
+  margin: 0;
+}
+#castStage {
+  text-align: right;
+  color: #ffe1a2;
+}
+#castGate {
+  font-size: min(8.8vw, 12.1vh);
+  font-weight: 600;
+  letter-spacing: 0.016em;
+  line-height: 1.1;
+}
+#castTrack {
+  width: 90%;
+  position: relative;
+  margin: 1vh auto;
+}
+#castTrack:before {
+  position: absolute;
+  height: 1px;
+  content: '';
+  inset: 50% 1%;
+  background: #bbd4f6;
+}
+#castTrack span {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(4.1vw, 5.9vh);
+  aspect-ratio: 1;
+  color: #87b2d2;
+  background: #0d3456;
+  border: 2px solid #46769a;
+  border-radius: 50%;
+  font-size: min(2.25vw, 3.1vh);
+  font-weight: 600;
+}
+#castTrack .tied {
+  border-color: #fff7d1;
+  color: #0a375b;
+  background: linear-gradient(135deg, #81fdff, #d5c7ff 56%, #ffcd89);
+  box-shadow: 0 0 26px #80ffff66;
+}
+#castTrack .passed {
+  background: #ffecb9;
+  color: #142d45;
+}
+#castTrack .current {
+  background: white;
+  color: #132a4e;
+  border-color: white;
+  box-shadow: 0 0 22px #b6f9ff;
+  transform: scale(1.22);
+}
+#castTrack .miss {
+  background: #704451;
+  color: #fda79a;
+  border-color: #f19385;
+}
+.castStats {
+  text-align: center;
+  width: 94%;
+  margin-top: 1.4vh;
+}
+.castStats > div {
+  flex: 1;
+}
+.castStats strong {
+  font-size: min(4.2vw, 6vh);
+  line-height: 1.2;
+}
+.castStats small {
+  font-size: min(1.37vw, 1.87vh);
+}
+#castFinal {
+  font-size: min(1.75vw, 2.45vh);
+  letter-spacing: 0.115em;
+  color: #ffefc7;
+}
+.record #castGate {
+  animation: recordGlow 1.45s ease-in-out infinite alternate;
+}
+@keyframes recordGlow {
+  to {
+    filter: drop-shadow(0 0 16px #ffdca3be);
+  }
+}
+
+@media (max-width: 900px) {
+  #leg {
+    top: 60px;
+    font-size: 10px;
+  }
+  #chain {
+    bottom: max(17px, env(safe-area-inset-bottom));
+  }
+  #callout {
+    top: 119px;
+  }
+  #duration {
+    font-size: 11px;
+  }
+  #inspector {
+    gap: 10px;
+  }
+}
+@media (max-aspect-ratio: 86/100) {
+  #results {
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+    min-height: 0;
+    justify-items: center;
+    gap: 1.5vh;
+  }
+  #results #print {
+    height: 100%;
+    max-height: min(44.2vh, 113vw);
+    width: auto;
+    min-height: 0;
+    aspect-ratio: 760/1000;
+  }
+  #flightCard {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: min(93vw, 55vh);
+    gap: 12px;
+    border-radius: 15px;
+    padding: min(4vw, 1.7vh);
+  }
+  #scoreCard {
+    width: 61%;
+    gap: 1vh;
+  }
+  #scoreCard small {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+  }
+  .scoreHead strong {
+    font-size: min(7vw, 3.7vh);
+    margin-top: 3px;
+  }
+  .rankLine {
+    padding-top: 0.65vh;
+  }
+  .rankLine span {
+    font-size: 12px;
+    margin-top: 0;
+  }
+  .rankLine b {
+    font-size: 15px;
+  }
+  #takeaway {
+    flex-direction: column;
+    gap: 0.8vh;
+    text-align: center;
+  }
+  #qrTap {
+    width: min(26vw, 12vh);
+  }
+  #takeaway b {
+    font-size: 13px;
+  }
+  #takeaway span,
+  #switchCode {
+    font-size: 11px;
+    margin-top: 3px;
+    text-align: center;
+    text-wrap: balance;
+  }
+  #finish {
+    padding-block: calc(max(20px, env(safe-area-inset-top)) + 48px)
+      calc(max(14px, env(safe-area-inset-bottom)) + 51px);
+  }
+  #inviteWing,
+  #finish .actions {
+    flex: none;
+    max-width: 94vw;
+    text-wrap: balance;
+  }
+  #pitch {
+    max-width: 91vw;
+    text-wrap: balance;
+  }
+  .hint {
+    font-size: clamp(13px, 3.55vw, 15px);
+    text-wrap: balance;
+  }
+  .hint em {
+    margin-inline: 0.5em;
+  }
+  :lang(en) .eyebrow {
+    font-size: clamp(10px, 2.7vw, 13px);
+    letter-spacing: 0.14em;
+    gap: 10px;
+    white-space: nowrap;
+  }
+  :lang(en) .eyebrow b {
+    width: min(6vw, 30px);
+  }
+  #fly,
+  #launch {
+    padding-inline: 22px;
+    font-size: clamp(16px, 4.7vw, 19px);
+  }
+  .handoffTop {
+    top: clamp(70px, 12vh, 114px);
+    padding-inline: 12px;
+  }
+  .handoffTop small {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+  }
+  .handoffTop h2 {
+    font-size: min(8.2vw, 5.1vh);
+    margin: 5px 0 6px;
+  }
+  #handoffRule {
+    font-size: clamp(11.5px, 3.2vw, 14px);
+    line-height: 1.34;
+    margin-bottom: 6px;
+  }
+  #handoffAction {
+    font-size: clamp(11.5px, 3.2vw, 14px);
+    line-height: 1.32;
+    padding: 5px 12px;
+    border-radius: 14px;
+  }
+  .launchPad {
+    bottom: 11.5%;
+  }
+  #lab h2 {
+    font-size: 22px;
+  }
+  .bars {
+    margin-left: 12px;
+  }
+  #chaseResult {
+    font-size: 17px;
+  }
+  #bonus {
+    font-size: 14px;
+  }
+}
+@media (max-width: 740px), (max-aspect-ratio: 86/100) {
+  #inspector {
+    gap: 5px;
+    height: 56%;
+    padding: 10px 17px;
+  }
+  #diagnose {
+    font-size: 13px;
+    height: 31px;
+  }
+  #inspector .cap {
+    font-size: 10px;
+  }
+  #inspector .tune {
+    gap: 4px;
+  }
+  #inspector #delta {
+    line-height: 1.34;
+  }
+}
+@media (max-width: 660px) {
+  #lists {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+  #lists td {
+    padding: 6px 0;
+  }
+  .projecting #board {
+    padding: 19px;
+  }
+  .projecting.racing #board {
+    padding: 2.2vh 5vw;
+  }
+  .castRibbon {
+    flex-wrap: wrap;
+    letter-spacing: 0.06em;
+  }
+  .castRibbon #castPair {
+    order: -1;
+    width: 100%;
+    margin-bottom: 1.4vh;
+  }
+  .castRibbon > span,
+  #castFinal,
+  .castStats small {
+    font-size: 11px;
+  }
+  #castTrack span {
+    width: 7.3vw;
+    font-size: 3.2vw;
+  }
+  #castTrack,
+  .castStats {
+    width: 100%;
+  }
+  .castStats strong {
+    font-size: 6vw;
+  }
+  .projecting .wallTail {
+    font-size: 12px;
+  }
+  #castGate {
+    font-size: 8.9vw;
+  }
+  #lab .cap {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+  }
+}
+@media (max-height: 650px) and (min-aspect-ratio: 86/100) {
+  #callout {
+    top: 75px;
+  }
+  #leg {
+    top: 24px;
+  }
+  #flightCard {
+    min-width: 0;
+    width: 34vw;
+    gap: 1.45vh;
+    padding: 2.45vh;
+  }
+  #scoreCard {
+    gap: 1vh;
+  }
+  #results #print {
+    width: min(51vw, 83vh);
+  }
+  #qrTap {
+    width: 13vh;
+  }
+  #results :is(small, span, b) {
+    font-size: 11px;
+  }
+  #results strong {
+    font-size: 24px;
+  }
+  .rankLine {
+    padding-top: 0.6vh;
+  }
+  #launch {
+    height: 44px;
+  }
+  .handoffTop {
+    top: 64px;
+  }
+  .handoffTop h2 {
+    font-size: 5vh;
+    margin: 4px 0;
+  }
+  #handoffRule,
+  #handoffAction {
+    font-size: 13px;
+  }
+  .launchPad {
+    bottom: 11%;
+  }
+}
+#callout:before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -15% -50%;
+  background: radial-gradient(ellipse, #092c568c, #092c5655 45%, transparent 73%);
+  pointer-events: none;
+}
+#callout[data-kind='miss']:before {
+  background: radial-gradient(ellipse, #082346ed, #0b2c5680 44%, transparent 75%);
+}
+#callout[data-kind='miss'] #bonus {
+  color: #ffede2;
+}
+#progress i {
+  flex: none;
+}
+body.projecting #board {
+  outline: none;
+}
+
+/* The landing band on the gauge mirrors the luminous interval on the crease. */
+#meter {
+  padding: 12px 18px 15px;
+  border: 1px solid #a8e9ff80;
+  border-radius: 18px;
+  background: linear-gradient(115deg, #052857ef, #0b315ee8);
+  box-shadow: 0 7px 23px #03214f42;
+  bottom: 4.3vh;
+  width: min(92vw, 368px);
+}
+#meter > div:first-child {
+  font-size: 16px;
+  letter-spacing: 0.02em;
+}
+#meter[data-link='yes'] i {
+  color: #86fff2;
+  filter: drop-shadow(0 0 4px #3fdcff);
+}
+#meter .track {
+  background: #8fc7fb4d;
+}
+#meter .track em {
+  width: auto;
+  right: 0;
+  top: -2px;
+  bottom: -2px;
+  background: #ffce672e;
+  border: 1px solid #ffe090;
+  border-radius: 3px;
+}
+#threshold::after {
+  left: 0;
+}
+#meter.ready,
+#meter.urgent {
+  border-color: #fff0a8;
+  box-shadow: 0 0 24px #ffbd6190;
+  background: #513816ed;
+}
+#meter.urgent {
+  color: #fff5af;
+  background: #90431aee;
+}
+#meter:is(.ready, .urgent) #chargeLabel {
+  font-weight: 750;
+  color: #fff3ba;
+}
+#meter.urgent #level {
+  background: #ffbb38;
+}
+#meter.late {
+  background: #781f2be6;
+  border-color: #ffb5a3;
+}
+#meter.late #level {
+  background: #ff937b;
+}
+#percent {
+  color: #ffe5a2;
+}
+#progress .mended {
+  background: #8cffff;
+  border: 2px solid #ffd05c;
+  box-shadow: 0 0 10px #ffcb5f;
+}
+.saved #impact,
+.rescued {
+  color: #ffe6a1;
+  text-shadow: 0 0 12px #ffb54c77;
+}
+#progress .perfect {
+  background: #fffadb;
+  border: 2px solid #ffc654;
+  box-shadow:
+    0 0 5px #fff,
+    0 0 14px #ffbb39;
+}
+#callout:is(.symmetric, .saved) #impact {
+  background: linear-gradient(165deg, #fff, #fff1af 65%, #ffc04a);
+  background-clip: text;
+  filter: drop-shadow(0 2px 4px #412a22);
+}
+#meter[data-harmony='yes'] {
+  background: linear-gradient(110deg, #184864f7, #64431cf2);
+  border-color: #fff4b3;
+  box-shadow:
+    0 0 28px #ffdc6daa,
+    inset 0 0 16px #ffcf652e;
+}
+#meter[data-harmony='yes'] #chargeLabel {
+  color: #fff4ae;
+}
+#trials {
+  background: #0d2344;
+  border: 1px solid #75dbff57;
+  border-radius: 11px;
+  padding: 0 12px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+#trials summary {
+  cursor: pointer;
+  padding-block: 11px;
+  color: #bbf4ff;
+}
+#trials summary b {
+  float: right;
+  color: #ffe2a0;
+}
+#trialRows {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 4px;
+  margin: 0;
+  padding-block: 10px;
+  border-block: 1px solid #a2e3ff30;
+}
+#trialRows dt,
+#localOnly {
+  color: #b8d6ef;
+}
+#trialRows dd {
+  margin: 0;
+  text-align: right;
+}
+#trials > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 5px;
+}
+#localOnly {
+  font-size: 11px;
+  letter-spacing: normal;
+}
+#clearTrials {
+  padding: 7px 9px;
+  border-radius: 6px;
+  color: #ffd597;
+  background: #7858364d;
+}
+.rescued {
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  white-space: normal;
+}
+#inviteWing {
+  color: #fff0c3;
+  text-shadow: 0 2px 8px #001535;
+  font-size: clamp(14px, 2.15vh, 24px);
+  font-weight: 500;
+  letter-spacing: 0.025em;
+  text-align: center;
+}
+#finish {
+  gap: min(2.4vh, 26px);
+}
+@media (max-width: 900px), (max-aspect-ratio: 86/100) {
+  #meter {
+    bottom: 10.1vh;
+  }
+  #meter > div:first-child {
+    font-size: 14px;
+  }
+  #inviteWing {
+    font-size: clamp(12px, 3.4vw, 16px);
+  }
+  #finish {
+    gap: 1.35vh;
+  }
+  #bar .numbers small {
+    letter-spacing: 0.04em;
+  }
+}
+@media (max-width: 420px) {
+  [data-mode='play'] #bar {
+    top: max(12px, env(safe-area-inset-top));
+    left: 14px;
+    right: 14px;
+  }
+  #scores {
+    gap: 12px;
+  }
+  #bar #scores small {
+    font-size: 9px;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+  nav {
+    gap: 5px;
+  }
+  nav .round {
+    width: 36px;
+    height: 36px;
+  }
+  #language {
+    height: 36px;
+    padding-inline: 7px;
+    gap: 4px;
+  }
+  #meter > div:first-child {
+    gap: 6px;
+    font-size: clamp(12px, 3.65vw, 14px);
+  }
+  #meter #percent {
+    font-size: 12px;
+  }
+  #callout {
+    top: 105px;
+  }
+  #bonus {
+    font-size: clamp(11px, 3.45vw, 14px);
+  }
+  #combo {
+    font-size: clamp(15px, 4.75vw, 19px);
+  }
+  #knots {
+    letter-spacing: 0.05em;
+  }
+  #flightCard {
+    gap: 8px;
+  }
+  #takeaway {
+    width: 36%;
+  }
+  #trials {
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+  #trialRows {
+    gap: 4px;
+  }
+}
+@media (max-height: 620px) and (orientation: landscape) {
+  #meter {
+    bottom: 2.5vh;
+    padding: 5px 12px 8px;
+    width: min(42vw, 340px);
+  }
+  #meter > div:first-child {
+    font-size: 12px;
+  }
+  #meter .track {
+    height: 4px;
+    margin-top: 5px;
+  }
+  #meter i {
+    display: none;
+  }
+  #meter #percent {
+    font-size: 11px;
+  }
+  #leg {
+    top: 10px;
+  }
+  #progress {
+    top: 34px;
+    width: 26vw;
+  }
+  #callout {
+    top: 56px;
+  }
+  #inviteWing {
+    font-size: 12px;
+  }
+}
