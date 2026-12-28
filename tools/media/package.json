@@ -1,0 +1,10 @@
+{
+  "name": "skyloom-local-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local demo encoder and probe only. Not used by the static game.",
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "@ffprobe-installer/ffprobe": "2.1.2"
+  }
+}
