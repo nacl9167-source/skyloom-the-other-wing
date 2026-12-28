@@ -1,0 +1,191 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tools/verify-launcher.mjs</file>
+  <line>80</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-launcher.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>&lt;html&gt;Argument type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;unknown&lt;/span&gt;&lt;/code&gt; is not assignable to parameter type &lt;code&gt;&lt;span style=&quot;&quot;&gt;RequestInfo&amp;#32;|&amp;#32;URL&lt;/span&gt;&lt;/code&gt;&lt;br/&gt;...&lt;br/&gt;&amp;nbsp;&amp;nbsp;Type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;unknown&lt;/span&gt;&lt;/code&gt; is not assignable to type &lt;code&gt;&lt;span style=&quot;&quot;&gt;Request&amp;#32;|&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;string&amp;#32;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;|&amp;#32;URL&lt;/span&gt;&lt;/code&gt;&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;unknown&lt;/span&gt;&lt;/code&gt; is not assignable to type &lt;code&gt;&lt;span style=&quot;&quot;&gt;URL&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>url</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>31</offset>
+  <length>3</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/wing-baselines.mjs</file>
+  <line>42</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/wing-baselines.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 2</description>
+  <highlighted_element>('hex')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/record-loops.mjs</file>
+  <line>145</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-loops.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 0</description>
+  <highlighted_element>('ascii', 0, 6)</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>29</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/verify.mjs</file>
+  <line>33</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/verify.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 0</description>
+  <highlighted_element>('en-US')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>33</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/players.mjs</file>
+  <line>38</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/players.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 2</description>
+  <highlighted_element>('hex')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>50</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/media-runtime.mjs</file>
+  <line>16</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/media-runtime.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 0..1</description>
+  <highlighted_element>('Run npm run record:setup before encoding or checking the film.', { cause: err })</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>19</offset>
+  <length>82</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/media-runtime.mjs</file>
+  <line>124</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/media-runtime.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 0</description>
+  <highlighted_element>('utf8')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>32</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/encode-demo.mjs</file>
+  <line>25</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/encode-demo.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 2</description>
+  <highlighted_element>('hex')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>58</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/deployment.mjs</file>
+  <line>119</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/deployment.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 0</description>
+  <highlighted_element>('en-US')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>32</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/record-demo.mjs</file>
+  <line>33</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/record-demo.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 2</description>
+  <highlighted_element>('hex')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>65</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/verify-demo.mjs</file>
+  <line>124</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-demo.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>&lt;html&gt;Argument type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;unknown&lt;/span&gt;&lt;/code&gt; is not assignable to parameter type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;string&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>await processMedia(probe, [</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>4</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/inspect-pycharm.mjs</file>
+  <line>58</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/inspect-pycharm.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 2</description>
+  <highlighted_element>('hex')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>77</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/distribution.mjs</file>
+  <line>14</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/distribution.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 0</description>
+  <highlighted_element>('utf8')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/distribution.mjs</file>
+  <line>16</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/distribution.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 2</description>
+  <highlighted_element>('hex')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>70</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>44</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 0</description>
+  <highlighted_element>('utf8', at + 46, at + 46 + length)</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>29</offset>
+  <length>35</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/verify-package.mjs</file>
+  <line>58</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/verify-package.mjs" />
+  <problem_class id="JSCheckFunctionSignatures" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Signature mismatch</problem_class>
+  <description>Invalid number of arguments, expected 0</description>
+  <highlighted_element>('utf8', local + 30, local + 30 + data.readUInt16LE(local + 26))</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>30</offset>
+  <length>64</length>
+</problem>
+</problems>

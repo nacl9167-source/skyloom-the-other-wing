@@ -1,0 +1,37 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION.md</file>
+  <line>41</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION.md" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>American English uses '-yz-' in suffixes</description>
+  <highlighted_element>analyser</highlighted_element>
+  <language>Markdown</language>
+  <offset>14</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/qr-license.txt</file>
+  <line>10</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/qr-license.txt" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>Long sentences (67 words here) are harder to read, according to the research; consider splitting</description>
+  <highlighted_element>conditions:</highlighted_element>
+  <language>TEXT</language>
+  <offset>45</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/qr-license.txt</file>
+  <line>21</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/qr-license.txt" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>Long sentences (46 words here) are harder to read, according to the research; consider splitting</description>
+  <highlighted_element>SOFTWARE.</highlighted_element>
+  <language>TEXT</language>
+  <offset>0</offset>
+  <length>9</length>
+</problem>
+</problems>

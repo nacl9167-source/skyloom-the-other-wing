@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tools/inspection-evidence.mjs</file>
+  <line>29</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/inspection-evidence.mjs" />
+  <problem_class id="RegExpSingleCharAlternation" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Single character alternation</problem_class>
+  <description>Single character alternation in RegExp</description>
+  <highlighted_element>\s|&gt;</highlighted_element>
+  <language>RegExp</language>
+  <offset>55</offset>
+  <length>4</length>
+</problem>
+</problems>

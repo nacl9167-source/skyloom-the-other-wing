@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tools/inspection-evidence.mjs</file>
+  <line>1</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/inspection-evidence.mjs" />
+  <problem_class id="ES6UnusedImports" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused import</problem_class>
+  <description>Unused import specifier readdirSync</description>
+  <highlighted_element>readdirSync</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20</offset>
+  <length>11</length>
+</problem>
+</problems>
