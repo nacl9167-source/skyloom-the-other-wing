@@ -1,0 +1,49 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M4.md</file>
+  <line>26</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M4.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>The honorific should be capitalized</description>
+  <highlighted_element>ms</highlighted_element>
+  <language>Markdown</language>
+  <offset>176</offset>
+  <length>2</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION.md</file>
+  <line>45</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>The honorific should be capitalized</description>
+  <highlighted_element>ms</highlighted_element>
+  <language>Markdown</language>
+  <offset>96</offset>
+  <length>2</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M2.md</file>
+  <line>43</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M2.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>A comma is probably missing here.</description>
+  <highlighted_element>176</highlighted_element>
+  <language>Markdown</language>
+  <offset>70</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/VERIFICATION_M2.md</file>
+  <line>95</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/VERIFICATION_M2.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>The honorific should be capitalized</description>
+  <highlighted_element>ms</highlighted_element>
+  <language>Markdown</language>
+  <offset>213</offset>
+  <length>2</length>
+</problem>
+</problems>

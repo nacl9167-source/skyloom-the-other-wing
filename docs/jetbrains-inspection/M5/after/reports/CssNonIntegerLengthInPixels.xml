@@ -1,0 +1,113 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>167</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>2.5</highlighted_element>
+  <language>CSS</language>
+  <offset>18</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>179</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>0.45</highlighted_element>
+  <language>CSS</language>
+  <offset>18</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>216</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>1.5</highlighted_element>
+  <language>CSS</language>
+  <offset>18</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>307</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>0.1</highlighted_element>
+  <language>CSS</language>
+  <offset>18</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>350</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>0.35</highlighted_element>
+  <language>CSS</language>
+  <offset>18</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>362</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>0.3</highlighted_element>
+  <language>CSS</language>
+  <offset>18</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>492</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>0.4</highlighted_element>
+  <language>CSS</language>
+  <offset>18</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>606</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>0.7</highlighted_element>
+  <language>CSS</language>
+  <offset>18</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>654</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>1.8</highlighted_element>
+  <language>CSS</language>
+  <offset>18</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>880</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>1.3</highlighted_element>
+  <language>CSS</language>
+  <offset>20</offset>
+  <length>3</length>
+</problem>
+</problems>

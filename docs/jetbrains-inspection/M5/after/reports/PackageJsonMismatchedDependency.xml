@@ -1,0 +1,147 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tools/media/package.json</file>
+  <line>7</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/media/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;@ffmpeg-installer/ffmpeg&quot; package is not installed</description>
+  <highlighted_element>1.1.0</highlighted_element>
+  <language>JSON</language>
+  <offset>33</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/media/package.json</file>
+  <line>8</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/media/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;@ffprobe-installer/ffprobe&quot; package is not installed</description>
+  <highlighted_element>2.1.2</highlighted_element>
+  <language>JSON</language>
+  <offset>35</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/package.json</file>
+  <line>38</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;@types/node&quot; package is not installed</description>
+  <highlighted_element>^24.0.0</highlighted_element>
+  <language>JSON</language>
+  <offset>20</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/package.json</file>
+  <line>39</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;fflate&quot; package is not installed</description>
+  <highlighted_element>^0.8.4</highlighted_element>
+  <language>JSON</language>
+  <offset>15</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/package.json</file>
+  <line>40</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;jsqr&quot; package is not installed</description>
+  <highlighted_element>^1.4.0</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/package.json</file>
+  <line>41</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;marked&quot; package is not installed</description>
+  <highlighted_element>^18.4.4</highlighted_element>
+  <language>JSON</language>
+  <offset>15</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/package.json</file>
+  <line>42</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;playwright&quot; package is not installed</description>
+  <highlighted_element>^1.56.1</highlighted_element>
+  <language>JSON</language>
+  <offset>19</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/package.json</file>
+  <line>43</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;pngjs&quot; package is not installed</description>
+  <highlighted_element>^7.0.0</highlighted_element>
+  <language>JSON</language>
+  <offset>14</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/package.json</file>
+  <line>44</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;prettier&quot; package is not installed</description>
+  <highlighted_element>^3.10.3</highlighted_element>
+  <language>JSON</language>
+  <offset>17</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/package.json</file>
+  <line>45</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;typescript&quot; package is not installed</description>
+  <highlighted_element>~5.9.3</highlighted_element>
+  <language>JSON</language>
+  <offset>19</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/package.json</file>
+  <line>46</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;vite&quot; package is not installed</description>
+  <highlighted_element>^7.2.0</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/package.json</file>
+  <line>47</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;vitest&quot; package is not installed</description>
+  <highlighted_element>^4.0.0</highlighted_element>
+  <language>JSON</language>
+  <offset>15</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/package.json</file>
+  <line>50</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/package.json" />
+  <problem_class id="PackageJsonMismatchedDependency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched dependencies in package.json</problem_class>
+  <description>The &quot;qrcode-generator&quot; package is not installed</description>
+  <highlighted_element>^2.0.4</highlighted_element>
+  <language>JSON</language>
+  <offset>25</offset>
+  <length>6</length>
+</problem>
+</problems>

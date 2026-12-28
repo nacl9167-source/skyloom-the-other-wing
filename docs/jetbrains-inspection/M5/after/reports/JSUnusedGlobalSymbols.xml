@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tools/stage.mjs</file>
+  <line>20</line>
+  <module>skyloom</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/stage.mjs" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function configurePreviewServer</description>
+  <highlighted_element>configurePreviewServer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>12</offset>
+  <length>22</length>
+</problem>
+</problems>
