@@ -1,0 +1,392 @@
+{
+  "complete": true,
+  "rehearsal": false,
+  "chrome": "159.0.8154.113",
+  "build": "c305e0eebff79318ce25d1c0b71acfc209b5b7d5b1a555efb1581178b0d91b9f",
+  "plan": "ad1303121252d894fce85d92cc66ccce7b356a89476a93f3f2627f84d8329e86",
+  "viewport": [
+    1280,
+    720
+  ],
+  "dpr": 1.5,
+  "fps": 60,
+  "seconds": 92.5,
+  "sourceSeconds": 206,
+  "cutList": [
+    {
+      "name": "hook",
+      "source": 330,
+      "length": 210,
+      "start": 0,
+      "view": "game"
+    },
+    {
+      "name": "invitation",
+      "source": 30,
+      "length": 210,
+      "start": 210,
+      "view": "game"
+    },
+    {
+      "name": "partners",
+      "source": 5040,
+      "length": 210,
+      "start": 420,
+      "view": "game"
+    },
+    {
+      "name": "solo",
+      "source": 8490,
+      "length": 240,
+      "start": 630,
+      "view": "game"
+    },
+    {
+      "name": "duo",
+      "source": 5250,
+      "length": 240,
+      "start": 870,
+      "view": "game"
+    },
+    {
+      "name": "tear",
+      "source": 795,
+      "length": 240,
+      "start": 1110,
+      "view": "game"
+    },
+    {
+      "name": "handoff",
+      "source": 2565,
+      "length": 180,
+      "start": 1350,
+      "view": "game"
+    },
+    {
+      "name": "save",
+      "source": 3075,
+      "length": 480,
+      "start": 1530,
+      "view": "game"
+    },
+    {
+      "name": "station",
+      "source": 3555,
+      "length": 390,
+      "start": 2010,
+      "view": "split"
+    },
+    {
+      "name": "crowd",
+      "source": 4710,
+      "length": 240,
+      "start": 2400,
+      "view": "wall"
+    },
+    {
+      "name": "finale",
+      "source": 6660,
+      "length": 750,
+      "start": 2640,
+      "view": "game"
+    },
+    {
+      "name": "keepsake",
+      "source": 7410,
+      "length": 240,
+      "start": 3390,
+      "view": "game"
+    },
+    {
+      "name": "tapestry",
+      "source": 11400,
+      "length": 210,
+      "start": 3630,
+      "view": "poster"
+    },
+    {
+      "name": "offline",
+      "source": 7680,
+      "length": 240,
+      "start": 3840,
+      "view": "game"
+    },
+    {
+      "name": "challenge",
+      "source": 7920,
+      "length": 270,
+      "start": 4080,
+      "view": "game"
+    },
+    {
+      "name": "winners",
+      "source": 10710,
+      "length": 240,
+      "start": 4350,
+      "view": "game"
+    },
+    {
+      "name": "controls",
+      "source": 11019,
+      "length": 300,
+      "start": 4590,
+      "view": "game"
+    },
+    {
+      "name": "evidence",
+      "source": 11610,
+      "length": 420,
+      "start": 4890,
+      "view": "proof"
+    },
+    {
+      "name": "close",
+      "source": 12030,
+      "length": 240,
+      "start": 5310,
+      "view": "cover"
+    }
+  ],
+  "events": [
+    [
+      6.55,
+      "#chargeLabel",
+      "Aligned · Release!"
+    ],
+    [
+      7.93,
+      "#impact",
+      "Perfect Symmetry!"
+    ],
+    [
+      16.43,
+      "#impact",
+      "Too far!"
+    ],
+    [
+      44,
+      "#handoffAction",
+      "Left 8/9 wings · Goal: mend stitch 03 together"
+    ],
+    [
+      57.33,
+      "#impact",
+      "Clutch Rescue!"
+    ],
+    [
+      57.33,
+      "#bonus",
+      "#001 × #002 · Streak saved +80"
+    ],
+    [
+      62.38,
+      "wall",
+      "2,000"
+    ],
+    [
+      82.3,
+      "wall",
+      "New duo record!"
+    ],
+    [
+      85,
+      "#partners",
+      "#002 × #003"
+    ],
+    [
+      90.5,
+      "#relay",
+      "480"
+    ],
+    [
+      121.45,
+      "#impact",
+      "Perfect Symmetry!"
+    ],
+    [
+      124.4,
+      "#total",
+      "25,960"
+    ],
+    [
+      130,
+      "#scanLabel",
+      "OFFLINE SCORE CARD"
+    ],
+    [
+      133.22,
+      "#codeTitle",
+      "Same-wing challenge"
+    ],
+    [
+      135,
+      "#scanLabel",
+      "SAME-WING CHALLENGE"
+    ],
+    [
+      144.91,
+      "#solo",
+      "390"
+    ],
+    [
+      180.24,
+      "#soloRows tr:first-child",
+      "01\t#004\t8,860"
+    ],
+    [
+      180.24,
+      "#duoRows tr:first-child",
+      "01\t#002 × #003\t17,280"
+    ],
+    [
+      187,
+      "#trialRows",
+      "Starts / finishes\n4 / 4\nFirst fold / mean\n2.60 s / 2.70 s\nFlights with a fold\n100.0% · 4/4\nEarly / too far / idle\n0 / 1 / 0\nEmpty / missed blue\n0 / 0\nSolo mean / best\n8,558 / 8,860\nDuo mean / best\n14,113 / 17,280\nPerfect / intact\n80.0% · 28/35\nWings rescued\n1\nVoluntary retries\n0.0% · 0/4"
+    ]
+  ],
+  "runs": [
+    {
+      "id": 1,
+      "partner": 0,
+      "edges": [
+        0,
+        186,
+        444,
+        734,
+        962,
+        1340,
+        1388,
+        1750,
+        1986,
+        2238,
+        2438,
+        2760,
+        3000,
+        3182,
+        3360,
+        3508,
+        3700,
+        3908
+      ],
+      "scores": [
+        8,
+        8,
+        8010,
+        7180,
+        0,
+        0,
+        35
+      ]
+    },
+    {
+      "id": 2,
+      "partner": 1,
+      "edges": [
+        0,
+        186,
+        444,
+        734,
+        962,
+        1172,
+        1388,
+        1750,
+        1986,
+        2238,
+        2438,
+        2760,
+        3000,
+        3182,
+        3360,
+        3508,
+        3700,
+        3908
+      ],
+      "scores": [
+        9,
+        9,
+        8680,
+        14960,
+        4,
+        4,
+        507
+      ]
+    },
+    {
+      "id": 3,
+      "partner": 2,
+      "edges": [
+        0,
+        186,
+        444,
+        734,
+        962,
+        1172,
+        1388,
+        1750,
+        1986,
+        2238,
+        2438,
+        2760,
+        3000,
+        3182,
+        3360,
+        3508,
+        3700,
+        3908
+      ],
+      "scores": [
+        9,
+        9,
+        8680,
+        17280,
+        0,
+        0,
+        511
+      ]
+    },
+    {
+      "id": 4,
+      "partner": 3,
+      "edges": [
+        0,
+        226,
+        436,
+        738,
+        962,
+        1172,
+        1388,
+        1750,
+        1986,
+        2238,
+        2438,
+        2760,
+        3000,
+        3182,
+        3360,
+        3508,
+        3700,
+        3908
+      ],
+      "scores": [
+        9,
+        9,
+        8860,
+        17030,
+        0,
+        0,
+        510
+      ]
+    }
+  ],
+  "errors": [],
+  "poster": "fdcb429699318a0e685d74728bc550839cdda28adf7684b2898d3a312e15b24e",
+  "hashes": "949ab8a9a630a36d939af77bcdad32a529514e29a9aadbd328195dbd62b4d8df",
+  "frames": 5550,
+  "audio": {
+    "source": "22cff8fd32ff464f909d1a80382b04e9d2748b6c9fbcb1577f83e237803d9ee3",
+    "mix": "2e29ecbcd322adc0ce59ef1b529645725896c4ce4de0fe6624e8a93d6ca8a1a1",
+    "sampleRate": 48000,
+    "samples": 4440000
+  },
+  "wallSeconds": 454.96
+}

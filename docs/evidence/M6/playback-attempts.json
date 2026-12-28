@@ -1,0 +1,421 @@
+{
+  "files": {
+    "mp4": "e941d86e49d25e3981bce8fa7631e8e9af5327db4931cb774d91d054fcecc189",
+    "webm": "d8b87a022365bececef1df0511ab3c3b3c70578ce6234ab9fd63d763f3038911"
+  },
+  "historicalTrialsNote": "The supplementary default-frame-cap runs and pre-warmup local player trials below are preserved from the initial M6 inline player diagnosis. The current build's full offline screening is recorded in screening.json.",
+  "supplementaryDefaultFrameCap": [
+    {
+      "mp4": {
+        "chrome": "159.0.8154.113",
+        "args": [
+          "--disable-background-networking"
+        ],
+        "codes": [
+          "offline total 25960",
+          "local challenge 17280, matching prior"
+        ],
+        "points": [
+          0.5,
+          1.05,
+          2.4,
+          5,
+          8,
+          12.4,
+          17.5,
+          21.65,
+          24.5,
+          29.2,
+          31.57,
+          36.37,
+          43.65,
+          49.3,
+          54.44,
+          55.19,
+          58.1,
+          62.3,
+          66.2,
+          71.1,
+          74.8,
+          79.8,
+          83.6,
+          90.2
+        ],
+        "run": {
+          "frames": 5550,
+          "dropped": 12,
+          "waiting": [],
+          "rate": 1,
+          "elapsed": 92.603
+        },
+        "errors": []
+      }
+    },
+    {
+      "mp4": {
+        "chrome": "159.0.8154.113",
+        "args": [
+          "--disable-background-networking"
+        ],
+        "codes": [
+          "offline total 25960",
+          "local challenge 17280, matching prior"
+        ],
+        "points": [
+          0.5,
+          1.05,
+          2.4,
+          5,
+          8,
+          12.4,
+          17.5,
+          21.65,
+          24.5,
+          29.2,
+          31.57,
+          36.37,
+          43.65,
+          49.3,
+          54.44,
+          55.19,
+          58.1,
+          62.3,
+          66.2,
+          71.1,
+          74.8,
+          79.8,
+          83.6,
+          90.2
+        ],
+        "run": {
+          "frames": 5550,
+          "dropped": 12,
+          "waiting": [],
+          "rate": 1,
+          "elapsed": 92.546
+        },
+        "errors": []
+      },
+      "webm": {
+        "chrome": "159.0.8154.113",
+        "args": [
+          "--disable-background-networking"
+        ],
+        "codes": [
+          "offline total 25960",
+          "local challenge 17280, matching prior"
+        ],
+        "points": [
+          0.5,
+          1.05,
+          2.4,
+          5,
+          8,
+          12.4,
+          17.5,
+          21.65,
+          24.5,
+          29.2,
+          31.57,
+          36.37,
+          43.65,
+          49.3,
+          54.44,
+          55.19,
+          58.1,
+          62.3,
+          66.2,
+          71.1,
+          74.8,
+          79.8,
+          83.6,
+          90.2
+        ],
+        "run": {
+          "frames": 5550,
+          "dropped": 9,
+          "waiting": [],
+          "rate": 1,
+          "elapsed": 92.564
+        },
+        "errors": []
+      }
+    },
+    {
+      "mp4": {
+        "chrome": "159.0.8154.113",
+        "args": [
+          "--disable-background-networking"
+        ],
+        "codes": [
+          "offline total 25960",
+          "local challenge 17280, matching prior"
+        ],
+        "points": [
+          0.5,
+          1.05,
+          2.4,
+          5,
+          8,
+          12.4,
+          17.5,
+          21.65,
+          24.5,
+          29.2,
+          31.57,
+          36.37,
+          43.65,
+          49.3,
+          54.44,
+          55.19,
+          58.1,
+          62.3,
+          66.2,
+          71.1,
+          74.8,
+          79.8,
+          83.6,
+          90.2
+        ],
+        "run": {
+          "frames": 5550,
+          "dropped": 8,
+          "waiting": [],
+          "rate": 1,
+          "elapsed": 92.546
+        },
+        "errors": []
+      },
+      "webm": {
+        "chrome": "159.0.8154.113",
+        "args": [
+          "--disable-background-networking"
+        ],
+        "codes": [
+          "offline total 25960",
+          "local challenge 17280, matching prior"
+        ],
+        "points": [
+          0.5,
+          1.05,
+          2.4,
+          5,
+          8,
+          12.4,
+          17.5,
+          21.65,
+          24.5,
+          29.2,
+          31.57,
+          36.37,
+          43.65,
+          49.3,
+          54.44,
+          55.19,
+          58.1,
+          62.3,
+          66.2,
+          71.1,
+          74.8,
+          79.8,
+          83.6,
+          90.2
+        ],
+        "run": {
+          "frames": 5550,
+          "dropped": 6,
+          "waiting": [],
+          "rate": 1,
+          "elapsed": 92.561
+        },
+        "errors": []
+      }
+    }
+  ],
+  "finalDefaultRunMachineLoadPercentEveryFiveSeconds": [
+    61.1,
+    34.7,
+    58.7,
+    53.6,
+    45.9,
+    44.2,
+    45,
+    37.1,
+    38.6,
+    44.5,
+    23.4,
+    22.7,
+    26.6,
+    29.7,
+    22.1,
+    20.9,
+    28.8,
+    19.3,
+    60.8,
+    75.7,
+    89.9,
+    88.1,
+    73.9,
+    75.6,
+    73.1,
+    77.1,
+    80.3,
+    69.3,
+    67,
+    75.5,
+    86.8,
+    95.3,
+    81,
+    75,
+    61.2,
+    66.9,
+    68.8,
+    62.9,
+    70.1
+  ],
+  "localFilesBeforeInlinePlayer": {
+    "guide": "51dc7257cdc58593f48bd32505788f6d5546d094faf757bcf8728728e06789af",
+    "args": [
+      "--disable-background-networking",
+      "--disable-frame-rate-limit",
+      "--disable-gpu-vsync",
+      "--disable-renderer-backgrounding"
+    ],
+    "views": [
+      {
+        "file": "SKYLOOM_Demo.mp4",
+        "sha256": "8fdf79243eaaaa62dc9295177004658551ec20be471d491d4ca7aa9df74c625c",
+        "chrome": "159.0.8154.113",
+        "run": {
+          "rate": 1,
+          "width": 1920,
+          "height": 1080,
+          "elementMuted": false,
+          "startTime": 0.000911,
+          "duration": 92.5,
+          "frames": 5550,
+          "dropped": 312,
+          "waiting": [],
+          "elapsed": 92.521
+        }
+      },
+      {
+        "file": "SKYLOOM_Demo.webm",
+        "sha256": "3d8788886dacdcf167a39a30cae4057b30e13f475d78f94e113521acb1171ecb",
+        "chrome": "159.0.8154.113",
+        "run": {
+          "rate": 1,
+          "width": 1920,
+          "height": 1080,
+          "elementMuted": false,
+          "startTime": 0.016727,
+          "duration": 92.508,
+          "frames": 5550,
+          "dropped": 11,
+          "waiting": [],
+          "elapsed": 92.542
+        }
+      }
+    ],
+    "remoteRequests": 0
+  },
+  "inlineOpeningBeforeDecoderWarmup": {
+    "guide": "cfa318f9748c378e7ba0075c9e7781b84b12fd271a336ca7dcee55a132ecf28f",
+    "args": [
+      "--disable-background-networking",
+      "--disable-frame-rate-limit",
+      "--disable-gpu-vsync",
+      "--disable-renderer-backgrounding"
+    ],
+    "views": [
+      {
+        "file": "SKYLOOM_Demo.mp4",
+        "sha256": "8fdf79243eaaaa62dc9295177004658551ec20be471d491d4ca7aa9df74c625c",
+        "chrome": "159.0.8154.113",
+        "run": {
+          "rate": 1,
+          "width": 1920,
+          "height": 1080,
+          "elementMuted": false,
+          "duration": 92.5,
+          "frames": 911,
+          "dropped": 4,
+          "drops": [
+            [
+              0.192,
+              4
+            ]
+          ],
+          "waiting": [],
+          "elapsed": 15.165
+        }
+      },
+      {
+        "file": "SKYLOOM_Demo.webm",
+        "sha256": "3d8788886dacdcf167a39a30cae4057b30e13f475d78f94e113521acb1171ecb",
+        "chrome": "159.0.8154.113",
+        "run": {
+          "rate": 1,
+          "width": 1920,
+          "height": 1080,
+          "elementMuted": false,
+          "duration": 92.508,
+          "frames": 910,
+          "dropped": 0,
+          "drops": [],
+          "waiting": [],
+          "elapsed": 15.165
+        }
+      }
+    ],
+    "remoteRequests": 0,
+    "errors": []
+  },
+  "inlineOpeningAfterDecoderWarmup": {
+    "guide": "6000b0d515f12d54afc5515d21ddc06f08906f87d337e53a1fe42b059cb9d62c",
+    "args": [
+      "--disable-background-networking",
+      "--disable-frame-rate-limit",
+      "--disable-gpu-vsync",
+      "--disable-renderer-backgrounding"
+    ],
+    "views": [
+      {
+        "file": "SKYLOOM_Demo.mp4",
+        "sha256": "8fdf79243eaaaa62dc9295177004658551ec20be471d491d4ca7aa9df74c625c",
+        "chrome": "159.0.8154.113",
+        "run": {
+          "rate": 1,
+          "width": 1920,
+          "height": 1080,
+          "elementMuted": false,
+          "duration": 92.5,
+          "frames": 910,
+          "dropped": 0,
+          "drops": [],
+          "waiting": [],
+          "elapsed": 15.152
+        }
+      },
+      {
+        "file": "SKYLOOM_Demo.webm",
+        "sha256": "3d8788886dacdcf167a39a30cae4057b30e13f475d78f94e113521acb1171ecb",
+        "chrome": "159.0.8154.113",
+        "run": {
+          "rate": 1,
+          "width": 1920,
+          "height": 1080,
+          "elementMuted": false,
+          "duration": 92.508,
+          "frames": 909,
+          "dropped": 0,
+          "drops": [],
+          "waiting": [],
+          "elapsed": 15.165
+        }
+      }
+    ],
+    "remoteRequests": 0,
+    "errors": []
+  }
+}

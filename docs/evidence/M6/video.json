@@ -1,0 +1,415 @@
+{
+  "files": {
+    "SKYLOOM_Demo.mp4": "e941d86e49d25e3981bce8fa7631e8e9af5327db4931cb774d91d054fcecc189",
+    "SKYLOOM_Demo.webm": "d8b87a022365bececef1df0511ab3c3b3c70578ce6234ab9fd63d763f3038911",
+    "SKYLOOM_Demo.srt": "89a7b9670c496236c0f3f7f10d657ce74b88f389a96608ce4a7079e93fd65415",
+    "SKYLOOM_Cover.png": "f6f240bd1188c2a3cf5159047dfb964d11ee9d4ab913114a17116492e72af7e3",
+    "SKYLOOM_Devpost.png": "9cd7f3010e424a5817bcaa20d27650fda81451ac18ef46a9dca2a9a7b72511a3",
+    "SKYLOOM_Poster.png": "fdcb429699318a0e685d74728bc550839cdda28adf7684b2898d3a312e15b24e"
+  },
+  "captions": 26,
+  "images": [
+    {
+      "name": "Cover.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1710439
+    },
+    {
+      "name": "Devpost.png",
+      "width": 1440,
+      "height": 960,
+      "bytes": 1265007
+    },
+    {
+      "name": "Poster.png",
+      "width": 3600,
+      "height": 2280,
+      "bytes": 9306697
+    }
+  ],
+  "streams": {
+    "mp4": {
+      "sha256": "e941d86e49d25e3981bce8fa7631e8e9af5327db4931cb774d91d054fcecc189",
+      "packets": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "color_primaries": "bt709",
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "60/1"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "92.500000",
+          "size": "58311385"
+        },
+        "frames": 5550,
+        "gaps": 0,
+        "spacingMs": [
+          17,
+          17
+        ],
+        "audioPackets": 4337,
+        "audioGaps": 0
+      },
+      "decode": {
+        "decoded": 5550,
+        "black": 0,
+        "intervals": 0,
+        "minLuma": 16.23,
+        "minContrast": 117,
+        "maxRepeatedFlightFrames": 0
+      },
+      "sound": {
+        "lufs": -16,
+        "lra": 7.6,
+        "truePeakDb": -3.2,
+        "duration": 92.50133,
+        "peak": 0.69351,
+        "clipped": 0,
+        "minimumQuarterSecondRms": 0.004436,
+        "masterCorrelation": 0.999966,
+        "folds": [
+          {
+            "name": "hook",
+            "picture": 126,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.98944,
+            "onsetRiseDb": 13.85,
+            "oneFrameEarlyDb": -2.03,
+            "oneFrameLateDb": -12.06,
+            "secondStrikeDb": 7.85
+          },
+          {
+            "name": "solo",
+            "picture": 811,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.98645,
+            "onsetRiseDb": 12.84,
+            "oneFrameEarlyDb": -0.5,
+            "oneFrameLateDb": -10.72,
+            "secondStrikeDb": 7.66
+          },
+          {
+            "name": "duo",
+            "picture": 1026,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.99043,
+            "onsetRiseDb": 12.68,
+            "oneFrameEarlyDb": 0.2,
+            "oneFrameLateDb": -12.3,
+            "secondStrikeDb": 7.64
+          },
+          {
+            "name": "save",
+            "picture": 1875,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.98927,
+            "onsetRiseDb": 11.54,
+            "oneFrameEarlyDb": 0.8,
+            "oneFrameLateDb": -10.1,
+            "secondStrikeDb": 5.64
+          },
+          {
+            "name": "finale",
+            "picture": 2883,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.99172,
+            "onsetRiseDb": 9.76,
+            "oneFrameEarlyDb": -0.4,
+            "oneFrameLateDb": -7.68,
+            "secondStrikeDb": 4.24
+          },
+          {
+            "name": "finale",
+            "picture": 3052,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.97661,
+            "onsetRiseDb": 11.49,
+            "oneFrameEarlyDb": 0.22,
+            "oneFrameLateDb": -5.74,
+            "secondStrikeDb": 3.5
+          },
+          {
+            "name": "finale",
+            "picture": 3246,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.99077,
+            "onsetRiseDb": 8.92,
+            "oneFrameEarlyDb": -0.45,
+            "oneFrameLateDb": -3.88,
+            "secondStrikeDb": 2.09
+          }
+        ]
+      },
+      "timeline": {
+        "programSeconds": 92.5,
+        "videoStartMs": 0,
+        "audioPrerollSamples": 0,
+        "firstSampleMs": 0,
+        "startDeltaMs": 0,
+        "decodedSamples": 4440064,
+        "extraSamples": 64
+      },
+      "quality": {
+        "frames": 5550,
+        "meanSSIM": 0.9948,
+        "minimumSSIM": 0.985098
+      },
+      "playback": {
+        "chrome": "159.0.8154.113",
+        "args": [
+          "--disable-background-networking",
+          "--disable-frame-rate-limit",
+          "--disable-gpu-vsync",
+          "--disable-renderer-backgrounding"
+        ],
+        "codes": [
+          "offline total 25960",
+          "local challenge 17280, matching prior"
+        ],
+        "points": [
+          0.5,
+          1.05,
+          2.4,
+          5,
+          8,
+          12.4,
+          17.5,
+          21.65,
+          24.5,
+          29.2,
+          31.57,
+          36.37,
+          43.65,
+          49.3,
+          54.44,
+          55.19,
+          58.1,
+          62.3,
+          66.2,
+          71.1,
+          74.8,
+          79.8,
+          83.6,
+          90.2
+        ],
+        "run": {
+          "frames": 5550,
+          "dropped": 0,
+          "waiting": [],
+          "rate": 1,
+          "elapsed": 92.541
+        },
+        "errors": []
+      }
+    },
+    "webm": {
+      "sha256": "d8b87a022365bececef1df0511ab3c3b3c70578ce6234ab9fd63d763f3038911",
+      "packets": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "color_primaries": "bt709",
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "60/1"
+          },
+          {
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "92.508000",
+          "size": "52704422"
+        },
+        "frames": 5550,
+        "gaps": 0,
+        "spacingMs": [
+          16,
+          17
+        ],
+        "audioPackets": 4626,
+        "audioGaps": 0
+      },
+      "decode": {
+        "decoded": 5550,
+        "black": 0,
+        "intervals": 0,
+        "minLuma": 16.2,
+        "minContrast": 118,
+        "maxRepeatedFlightFrames": 0
+      },
+      "sound": {
+        "lufs": -16,
+        "lra": 7.6,
+        "truePeakDb": -3.2,
+        "duration": 92.5,
+        "peak": 0.6955,
+        "clipped": 0,
+        "minimumQuarterSecondRms": 0.004453,
+        "masterCorrelation": 0.998771,
+        "folds": [
+          {
+            "name": "hook",
+            "picture": 126,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.99576,
+            "onsetRiseDb": 13.99,
+            "oneFrameEarlyDb": -2.01,
+            "oneFrameLateDb": -12.11,
+            "secondStrikeDb": 8.1
+          },
+          {
+            "name": "solo",
+            "picture": 811,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.99499,
+            "onsetRiseDb": 13.2,
+            "oneFrameEarlyDb": -0.6,
+            "oneFrameLateDb": -11.07,
+            "secondStrikeDb": 7.97
+          },
+          {
+            "name": "duo",
+            "picture": 1026,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.99595,
+            "onsetRiseDb": 12.76,
+            "oneFrameEarlyDb": 0.27,
+            "oneFrameLateDb": -12.48,
+            "secondStrikeDb": 7.92
+          },
+          {
+            "name": "save",
+            "picture": 1875,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.99627,
+            "onsetRiseDb": 11.75,
+            "oneFrameEarlyDb": 0.74,
+            "oneFrameLateDb": -10.22,
+            "secondStrikeDb": 5.75
+          },
+          {
+            "name": "finale",
+            "picture": 2883,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.99758,
+            "onsetRiseDb": 9.91,
+            "oneFrameEarlyDb": -0.4,
+            "oneFrameLateDb": -7.82,
+            "secondStrikeDb": 4.46
+          },
+          {
+            "name": "finale",
+            "picture": 3052,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.99783,
+            "onsetRiseDb": 11.69,
+            "oneFrameEarlyDb": 0.35,
+            "oneFrameLateDb": -6.03,
+            "secondStrikeDb": 3.67
+          },
+          {
+            "name": "finale",
+            "picture": 3246,
+            "offsetSamples": 0,
+            "attackCorrelation": 0.99748,
+            "onsetRiseDb": 9.03,
+            "oneFrameEarlyDb": -0.32,
+            "oneFrameLateDb": -3.94,
+            "secondStrikeDb": 2.32
+          }
+        ]
+      },
+      "timeline": {
+        "programSeconds": 92.5,
+        "videoStartMs": 7,
+        "audioPrerollSamples": 312,
+        "firstSampleMs": -0.5,
+        "startDeltaMs": 7.5,
+        "decodedSamples": 4440000,
+        "extraSamples": 0
+      },
+      "quality": {
+        "frames": 5550,
+        "meanSSIM": 0.993726,
+        "minimumSSIM": 0.982609
+      },
+      "playback": {
+        "chrome": "159.0.8154.113",
+        "args": [
+          "--disable-background-networking",
+          "--disable-frame-rate-limit",
+          "--disable-gpu-vsync",
+          "--disable-renderer-backgrounding"
+        ],
+        "codes": [
+          "offline total 25960",
+          "local challenge 17280, matching prior"
+        ],
+        "points": [
+          0.5,
+          1.05,
+          2.4,
+          5,
+          8,
+          12.4,
+          17.5,
+          21.65,
+          24.5,
+          29.2,
+          31.57,
+          36.37,
+          43.65,
+          49.3,
+          54.44,
+          55.19,
+          58.1,
+          62.3,
+          66.2,
+          71.1,
+          74.8,
+          79.8,
+          83.6,
+          90.2
+        ],
+        "run": {
+          "frames": 5550,
+          "dropped": 0,
+          "waiting": [],
+          "rate": 1,
+          "elapsed": 92.561
+        },
+        "errors": []
+      }
+    }
+  }
+}

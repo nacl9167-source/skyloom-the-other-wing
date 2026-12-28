@@ -1,0 +1,48 @@
+{
+  "master": "949ab8a9a630a36d939af77bcdad32a529514e29a9aadbd328195dbd62b4d8df",
+  "chrome": "159.0.8154.113",
+  "loops": [
+    {
+      "file": "01-symmetry-loop.gif",
+      "bytes": 2949278,
+      "width": 672,
+      "height": 378,
+      "frames": 62,
+      "seconds": 3.1,
+      "fps": 20,
+      "infinite": true,
+      "minMeanLuma": 88.95,
+      "seamMeanDifference": 0.841,
+      "p95MeanDifference": 5.651,
+      "sha256": "50ce8d23fec5390731dce84b439022de1a450d738a3aa3f17ad1ac939fa976ee"
+    },
+    {
+      "file": "02-clutch-rescue.gif",
+      "bytes": 4610540,
+      "width": 640,
+      "height": 360,
+      "frames": 119,
+      "seconds": 5.95,
+      "fps": 20,
+      "infinite": true,
+      "minMeanLuma": 87.79,
+      "seamMeanDifference": 0.702,
+      "p95MeanDifference": 6.711,
+      "sha256": "326c380dc626cd3197bf293e4203a54180033b59b860f7ef63394cf6d2321b92"
+    },
+    {
+      "file": "03-finale-poster.gif",
+      "bytes": 4919614,
+      "width": 640,
+      "height": 360,
+      "frames": 89,
+      "seconds": 4.45,
+      "fps": 20,
+      "infinite": true,
+      "minMeanLuma": 59.02,
+      "seamMeanDifference": 6.235,
+      "p95MeanDifference": 10.911,
+      "sha256": "0988730079657f7f9795103334d00d31a8d84c41150b1f3c18f1411dddf64512"
+    }
+  ]
+}

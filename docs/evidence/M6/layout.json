@@ -1,0 +1,1233 @@
+{
+  "chrome": "159.0.8154.113",
+  "checks": [
+    {
+      "key": "en-320",
+      "name": "home",
+      "text": 12,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "aligned",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "symmetry",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "miss",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "handoff",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "stray",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "clutch",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "live-clutch",
+      "text": 30,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "rescue-result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "last-wing",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "final-perfect",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "live-final-perfect",
+      "text": 37,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "finale",
+      "text": 11,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "live",
+      "text": 43,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "qr-card",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "challenge",
+      "text": 21,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "qr-challenge",
+      "text": 3,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "board",
+      "text": 29,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "operator",
+      "text": 7,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "inspector",
+      "text": 20,
+      "scroll": [
+        "inspector"
+      ]
+    },
+    {
+      "key": "en-320",
+      "name": "trials",
+      "text": 42,
+      "scroll": [
+        "inspector"
+      ]
+    },
+    {
+      "key": "en-320",
+      "name": "unranked",
+      "text": 19,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "saved",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-320",
+      "name": "challenge-home",
+      "text": 12,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "home",
+      "text": 12,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "aligned",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "symmetry",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "miss",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "handoff",
+      "text": 16,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "stray",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "clutch",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "live-clutch",
+      "text": 30,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "rescue-result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "last-wing",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "final-perfect",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "live-final-perfect",
+      "text": 37,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "finale",
+      "text": 11,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "live",
+      "text": 43,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "qr-card",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "challenge",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "qr-challenge",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "board",
+      "text": 29,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "operator",
+      "text": 6,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "inspector",
+      "text": 20,
+      "scroll": [
+        "inspector"
+      ]
+    },
+    {
+      "key": "zh-320",
+      "name": "trials",
+      "text": 42,
+      "scroll": [
+        "inspector"
+      ]
+    },
+    {
+      "key": "zh-320",
+      "name": "unranked",
+      "text": 19,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "saved",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-320",
+      "name": "challenge-home",
+      "text": 12,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "home",
+      "text": 12,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "aligned",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "symmetry",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "miss",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "handoff",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "stray",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "clutch",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "live-clutch",
+      "text": 30,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "rescue-result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "last-wing",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "final-perfect",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "live-final-perfect",
+      "text": 37,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "finale",
+      "text": 11,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "live",
+      "text": 43,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "qr-card",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "challenge",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "qr-challenge",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "board",
+      "text": 29,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "operator",
+      "text": 6,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "inspector",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "trials",
+      "text": 42,
+      "scroll": [
+        "inspector"
+      ]
+    },
+    {
+      "key": "en-390",
+      "name": "unranked",
+      "text": 19,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "saved",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-390",
+      "name": "challenge-home",
+      "text": 12,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "home",
+      "text": 12,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "aligned",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "symmetry",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "miss",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "handoff",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "stray",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "clutch",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "live-clutch",
+      "text": 30,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "rescue-result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "last-wing",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "final-perfect",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "live-final-perfect",
+      "text": 37,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "finale",
+      "text": 11,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "live",
+      "text": 43,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "qr-card",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "challenge",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "qr-challenge",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "board",
+      "text": 29,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "operator",
+      "text": 6,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "inspector",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "trials",
+      "text": 42,
+      "scroll": [
+        "inspector"
+      ]
+    },
+    {
+      "key": "zh-390",
+      "name": "unranked",
+      "text": 19,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "saved",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-390",
+      "name": "challenge-home",
+      "text": 12,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "home",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "aligned",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "symmetry",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "miss",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "handoff",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "stray",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "clutch",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "live-clutch",
+      "text": 30,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "rescue-result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "last-wing",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "final-perfect",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "live-final-perfect",
+      "text": 37,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "finale",
+      "text": 11,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "live",
+      "text": 43,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "qr-card",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "challenge",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "qr-challenge",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "board",
+      "text": 29,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "operator",
+      "text": 6,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "inspector",
+      "text": 20,
+      "scroll": [
+        "inspector"
+      ]
+    },
+    {
+      "key": "en-1280",
+      "name": "trials",
+      "text": 42,
+      "scroll": [
+        "inspector"
+      ]
+    },
+    {
+      "key": "en-1280",
+      "name": "unranked",
+      "text": 19,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "saved",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-1280",
+      "name": "challenge-home",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "home",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "aligned",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "symmetry",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "miss",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "handoff",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "stray",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "clutch",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "live-clutch",
+      "text": 30,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "rescue-result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "last-wing",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "final-perfect",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "live-final-perfect",
+      "text": 37,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "finale",
+      "text": 11,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "live",
+      "text": 43,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "qr-card",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "challenge",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "qr-challenge",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "board",
+      "text": 29,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "operator",
+      "text": 6,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "inspector",
+      "text": 20,
+      "scroll": [
+        "inspector"
+      ]
+    },
+    {
+      "key": "zh-1280",
+      "name": "trials",
+      "text": 42,
+      "scroll": [
+        "inspector"
+      ]
+    },
+    {
+      "key": "zh-1280",
+      "name": "unranked",
+      "text": 19,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "saved",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-1280",
+      "name": "challenge-home",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "home",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "aligned",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "symmetry",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "miss",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "handoff",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "stray",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "clutch",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "live-clutch",
+      "text": 30,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "rescue-result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "last-wing",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "final-perfect",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "live-final-perfect",
+      "text": 37,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "finale",
+      "text": 11,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "live",
+      "text": 43,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "qr-card",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "challenge",
+      "text": 21,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "qr-challenge",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "board",
+      "text": 29,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "operator",
+      "text": 6,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "inspector",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "trials",
+      "text": 42,
+      "scroll": [
+        "inspector"
+      ]
+    },
+    {
+      "key": "en-1440",
+      "name": "unranked",
+      "text": 19,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "saved",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "en-1440",
+      "name": "challenge-home",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "home",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "aligned",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "symmetry",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "miss",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "handoff",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "stray",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "clutch",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "live-clutch",
+      "text": 30,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "rescue-result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "last-wing",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "final-perfect",
+      "text": 13,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "live-final-perfect",
+      "text": 37,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "finale",
+      "text": 11,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "result",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "live",
+      "text": 43,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "qr-card",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "challenge",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "qr-challenge",
+      "text": 2,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "board",
+      "text": 29,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "operator",
+      "text": 6,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "inspector",
+      "text": 20,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "trials",
+      "text": 42,
+      "scroll": [
+        "inspector"
+      ]
+    },
+    {
+      "key": "zh-1440",
+      "name": "unranked",
+      "text": 19,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "saved",
+      "text": 15,
+      "scroll": []
+    },
+    {
+      "key": "zh-1440",
+      "name": "challenge-home",
+      "text": 13,
+      "scroll": []
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "qr": 16,
+  "canvasLabels": 20144
+}

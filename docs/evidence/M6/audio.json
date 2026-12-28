@@ -1,0 +1,88 @@
+{
+  "chrome": "159.0.8154.113",
+  "rate": 48000,
+  "channels": "dual mono",
+  "runs": [
+    {
+      "name": "tear",
+      "knots": 8,
+      "lufs": -23.4,
+      "lra": 3.8,
+      "truePeakDb": -9.8,
+      "clipped": 0,
+      "peak": 0.323,
+      "folds": 8,
+      "musicDbRelativeToMix": [
+        -16.924,
+        -14.509,
+        -13.663
+      ]
+    },
+    {
+      "name": "clutch",
+      "knots": 9,
+      "lufs": -22.6,
+      "lra": 3.8,
+      "truePeakDb": -9.3,
+      "clipped": 0,
+      "peak": 0.343,
+      "folds": 9,
+      "musicDbRelativeToMix": [
+        -16.924,
+        -14.656,
+        -13.67
+      ]
+    },
+    {
+      "name": "perfect",
+      "knots": 9,
+      "lufs": -22.6,
+      "lra": 3.8,
+      "truePeakDb": -9.3,
+      "clipped": 0,
+      "peak": 0.343,
+      "folds": 9,
+      "musicDbRelativeToMix": [
+        -16.924,
+        -14.054,
+        -13.559
+      ]
+    },
+    {
+      "name": "reach",
+      "knots": 9,
+      "lufs": -22.6,
+      "lra": 3.5,
+      "truePeakDb": -9.3,
+      "clipped": 0,
+      "peak": 0.343,
+      "folds": 9,
+      "musicDbRelativeToMix": [
+        -16.979,
+        -14.069,
+        -13.573
+      ]
+    },
+    {
+      "name": "mute",
+      "knots": 9,
+      "lufs": -23.2,
+      "lra": 5.5,
+      "truePeakDb": -10,
+      "clipped": 0,
+      "peak": 0.317,
+      "silentSamples": 179520,
+      "switches": 8,
+      "hardCutStep": 0.04235,
+      "maxSwitchStep": 0.01133
+    }
+  ],
+  "errors": [],
+  "button": {
+    "viewport": "390x844",
+    "clicks": 3,
+    "mutedSamples": 47280,
+    "restored": true,
+    "persisted": true
+  }
+}

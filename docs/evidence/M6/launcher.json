@@ -1,0 +1,11 @@
+{
+  "mode": "Play-SKYLOOM.cmd",
+  "appTitleMatched": true,
+  "controls": [
+    "Hold to Draw Your Wing",
+    "Daily board"
+  ],
+  "build": "c305e0eebff79318ce25d1c0b71acfc209b5b7d5b1a555efb1581178b0d91b9f",
+  "freshProfile": true,
+  "method": "Windows UI Automation by isolated Chrome profile, app title, two named elements and loopback response hash. Local source copy with existing dependencies."
+}

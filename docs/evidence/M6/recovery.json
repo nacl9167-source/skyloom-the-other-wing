@@ -1,0 +1,86 @@
+{
+  "chrome": "159.0.8154.113",
+  "errors": [],
+  "m4": [
+    {
+      "release": 60,
+      "tick": 420,
+      "text": "错过云门",
+      "impact": "错过云门",
+      "detail": "偏低 · 早点按住"
+    },
+    {
+      "release": null,
+      "tick": 220,
+      "text": "松开下滑",
+      "impact": "错过云门",
+      "detail": "偏高 · 早点松开"
+    }
+  ],
+  "wall": {
+    "lateJoin": true,
+    "reloaded": true,
+    "staleMs": 10000,
+    "resumedGate": 2,
+    "writes": 0
+  },
+  "practice": {
+    "solo": 3530,
+    "duo": 1060,
+    "entries": 0,
+    "handoff": true
+  },
+  "c2": [
+    {
+      "release": 60,
+      "tick": 61,
+      "text": "收早了 · 再按住！",
+      "impact": "收早了！",
+      "detail": "下一针多拉一点再松手"
+    },
+    {
+      "release": null,
+      "tick": 246,
+      "text": "贪远了 · 先松手",
+      "impact": "贪远了！",
+      "detail": "下一针提前松手"
+    }
+  ],
+  "feedback": {
+    "hit": 312,
+    "frozenTicks": 6,
+    "pitchHz": [
+      253,
+      433
+    ],
+    "goldNotes": [
+      880,
+      987.77
+    ],
+    "paperBursts": 2
+  },
+  "trials": {
+    "starts": 3,
+    "finishes": 1,
+    "retries": 2,
+    "early": 1,
+    "late": 1,
+    "clearPreservesArchive": true,
+    "qrVerified": true
+  },
+  "interruption": {
+    "touchCancel": true,
+    "hiddenTicks": 600,
+    "modalTicks": 240,
+    "reload": true,
+    "attractWrites": 0
+  },
+  "recovery": {
+    "invalidStorage": true,
+    "badChallenge": true,
+    "quota": true,
+    "noAudio": true,
+    "noBroadcast": true,
+    "inMemoryHandoff": true
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "guide": "a695a9dc37e4f1b60b3c17148541d991f024cdf02a59f12e6b2206fa1879e943",
+  "args": [
+    "--disable-background-networking",
+    "--disable-frame-rate-limit",
+    "--disable-gpu-vsync",
+    "--disable-renderer-backgrounding"
+  ],
+  "views": [
+    {
+      "file": "SKYLOOM_Demo.mp4",
+      "sha256": "e941d86e49d25e3981bce8fa7631e8e9af5327db4931cb774d91d054fcecc189",
+      "chrome": "159.0.8154.113",
+      "run": {
+        "rate": 1,
+        "width": 1920,
+        "height": 1080,
+        "elementMuted": false,
+        "duration": 92.5,
+        "frames": 5550,
+        "dropped": 0,
+        "drops": [],
+        "waiting": [],
+        "elapsed": 92.562
+      }
+    },
+    {
+      "file": "SKYLOOM_Demo.webm",
+      "sha256": "d8b87a022365bececef1df0511ab3c3b3c70578ce6234ab9fd63d763f3038911",
+      "chrome": "159.0.8154.113",
+      "run": {
+        "rate": 1,
+        "width": 1920,
+        "height": 1080,
+        "elementMuted": false,
+        "duration": 92.508,
+        "frames": 5550,
+        "dropped": 0,
+        "drops": [],
+        "waiting": [],
+        "elapsed": 92.57
+      }
+    }
+  ],
+  "remoteRequests": 0,
+  "errors": []
+}

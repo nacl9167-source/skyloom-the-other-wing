@@ -1,0 +1,59 @@
+{
+  "chrome": "159.0.8154.113",
+  "runs": [
+    {
+      "id": 1,
+      "partner": 0,
+      "seconds": 36.466,
+      "frames": 4991,
+      "fps": 138.6,
+      "p95ms": 7.3,
+      "solo": 7170,
+      "duo": 8760,
+      "knots": 8,
+      "rescued": "",
+      "perfect": "01 · 02 · 04 · 06 · 08",
+      "clutch": "",
+      "firstFold": 312
+    },
+    {
+      "id": 1,
+      "partner": 0,
+      "seconds": 36.717,
+      "frames": 5092,
+      "fps": 141.4,
+      "p95ms": 7.3,
+      "solo": 0,
+      "duo": 0,
+      "knots": 0,
+      "rescued": "",
+      "perfect": "",
+      "clutch": "",
+      "firstFold": null
+    },
+    {
+      "id": 2,
+      "partner": 1,
+      "seconds": 36.35,
+      "frames": 5140,
+      "fps": 142.8,
+      "p95ms": 7.3,
+      "solo": 8860,
+      "duo": 14710,
+      "knots": 9,
+      "rescued": "03",
+      "perfect": "02 · 04 · 05 · 06 · 07 · 08 · 09",
+      "clutch": "03",
+      "firstFold": 360
+    }
+  ],
+  "shots": [
+    "01-loop.png",
+    "02-fold.png",
+    "03-stray.png",
+    "04-rescued.png",
+    "05-finale.png",
+    "06-poster.png"
+  ],
+  "errors": []
+}

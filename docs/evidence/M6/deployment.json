@@ -1,0 +1,80 @@
+{
+  "zip": "a30cbd0e9b5c072d8eac527e121a489eb8c7e1f1cac94152ec0f272c0b7dab66",
+  "offline": "5ffa440f8c2a1f4dffd742c11404bc7b2cfb2ff7173de036c67b099c2dd0636e",
+  "files": 9,
+  "chrome": "159.0.8154.113",
+  "runs": [
+    {
+      "kind": "file",
+      "networkRequests": 0,
+      "sky": 89,
+      "scores": [
+        [
+          1,
+          0,
+          8010,
+          7180
+        ],
+        [
+          2,
+          1,
+          8680,
+          14960
+        ]
+      ],
+      "qr": [
+        "text"
+      ],
+      "wall": true
+    },
+    {
+      "kind": "root",
+      "networkRequests": 16,
+      "sky": 89,
+      "scores": [
+        [
+          1,
+          0,
+          8010,
+          7180
+        ],
+        [
+          2,
+          1,
+          8680,
+          14960
+        ]
+      ],
+      "qr": [
+        "text",
+        "same wing"
+      ],
+      "wall": true
+    },
+    {
+      "kind": "subpath",
+      "networkRequests": 16,
+      "sky": 89,
+      "scores": [
+        [
+          1,
+          0,
+          8010,
+          7180
+        ],
+        [
+          2,
+          1,
+          8680,
+          14960
+        ]
+      ],
+      "qr": [
+        "text",
+        "same wing"
+      ],
+      "wall": true
+    }
+  ],
+  "errors": []
+}
